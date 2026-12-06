@@ -14,6 +14,9 @@ import {
   FolderOpen,
   ChevronDown,
   ChevronUp,
+  Layers,
+  Check,
+  Loader2,
 } from 'lucide-react';
 import { engine, SimDrumBand } from './lib/AudioEngine';
 import { analyzeAudio, detectOnsets } from './lib/audioProcessing';
@@ -72,6 +75,18 @@ import { StaticWaveform } from './components/StaticWaveform';
 import { AuditionMode, CacheSourceKind, StemStudio } from './components/StemStudio';
 import { GlobalTransport } from './components/GlobalTransport';
 import { SpectrumVisualizer } from './components/SpectrumVisualizer';
+
+interface BundledStepSyncCombo {
+  id: string;
+  label: string;
+  fileName: string;
+  detail: string;
+}
+
+const BUNDLED_STEPSYNC_COMBOS: BundledStepSyncCombo[] = [
+  { id: '166', label: '166', fileName: '166.m4a', detail: '96 BPM' },
+  { id: 'bvr008', label: 'bvr008', fileName: 'bvr008.m4a', detail: '146 BPM' },
+];
 
 export default function App() {
   const [audioMeta, setAudioMeta] = useState<AudioMetadata | null>({
@@ -165,6 +180,10 @@ export default function App() {
   const [cacheSource, setCacheSource] = useState<CacheSourceKind>(null);
   const [spectralBuildNonce, setSpectralBuildNonce] = useState(0);
   const [hydratedFileKey, setHydratedFileKey] = useState<string | null>(null);
+  const [stepSyncMenuOpen, setStepSyncMenuOpen] = useState(false);
+  const [loadingStepSyncId, setLoadingStepSyncId] = useState<string | null>(null);
+  const stepSyncMenuRef = useRef<HTMLDivElement | null>(null);
+  const bundledLoadReqRef = useRef<number>(0);
   const [syncPanelOpen, setSyncPanelOpen] = useState(false);
   const [startDraft, setStartDraft] = useState('');
   const [startFocused, setStartFocused] = useState(false);
@@ -658,23 +677,65 @@ export default function App() {
     setHydratedFileKey(fileName);
   };
 
-  useEffect(() => {
-    const loadDefaultAudio = async () => {
-      try {
-        setHydratedFileKey(null);
-        const response = await fetch('/166.m4a');
-        if (!response.ok) return;
-        const arrayBuffer = await response.arrayBuffer();
-        const audioCtx = new (window.AudioContext || (window as any).webkitAudioContext)();
-        const decodedData = await audioCtx.decodeAudioData(arrayBuffer);
+  const loadBundledStepSyncCombo = async (
+    comboId: string,
+    options?: { isInitial?: boolean }
+  ) => {
+    const combo = BUNDLED_STEPSYNC_COMBOS.find((c) => c.id === comboId);
+    if (!combo) return;
 
-        engine.setBuffer(decodedData);
+    const reqId = ++bundledLoadReqRef.current;
+    setStepSyncMenuOpen(false);
+    setLoadingStepSyncId(combo.id);
+    setUploadError(null);
 
-        let initialOnsets: number[] = [];
+    let audioCtx: AudioContext | null = null;
+    try {
+      if (!options?.isInitial) {
+        engine.pause();
+        engine.seek(0);
+        setIsPlaying(false);
+        cancelActiveSeparation();
+        customDrumPcmRef.current = null;
+        stemClearedRef.current = false;
+        setCacheSource(null);
+        setDrumBuffer(null);
+        engine.setDrumBuffer(null);
+        setBandEnvelopes(null);
+        setSpectralCache(null);
+        setStemDiagnostics(null);
+        setStemStatus('idle');
+        setStemProgress(0);
+        setStemStage('');
+        setStemError(null);
+        setAuditionMode('mix');
+        setRawEvents([]);
+        setManualEdits({ suppressions: [], additions: [] });
+        setManualEditHistory([]);
+        setProjectStatus(null);
+      }
+
+      setHydratedFileKey(null);
+      const response = await fetch(`/${encodeURIComponent(combo.fileName)}`);
+      if (!response.ok) {
+        throw new Error(`Could not fetch /${combo.fileName}`);
+      }
+      const arrayBuffer = await response.arrayBuffer();
+      if (bundledLoadReqRef.current !== reqId) return;
+
+      audioCtx = new (window.AudioContext || (window as any).webkitAudioContext)();
+      const decodedData = await audioCtx.decodeAudioData(arrayBuffer);
+      if (bundledLoadReqRef.current !== reqId) return;
+
+      engine.setBuffer(decodedData);
+
+      let initialOnsets: number[] | undefined;
+      if (combo.id === '166') {
         try {
           const eventsRes = await fetch('/recorded-events.json');
           if (eventsRes.ok) {
             const eventsData = await eventsRes.json();
+            if (bundledLoadReqRef.current !== reqId) return;
             setRawEvents(eventsData);
 
             const secondsPerBeat = 60.0 / 96.0;
@@ -702,39 +763,97 @@ export default function App() {
               return offset + nearest16th * secondsPerBeat;
             });
             initialOnsets = [...new Set<number>(quantizedOnsets)].sort((a, b) => a - b);
-          } else {
-            initialOnsets = await detectOnsets(decodedData);
           }
         } catch {
-          initialOnsets = await detectOnsets(decodedData);
+          // Optional fallback file
         }
+      }
 
-        const fallbackMeta: AudioMetadata = {
-          fileName: '166.m4a',
-          sampleRate: decodedData.sampleRate,
-          duration: decodedData.duration,
-          onsets: initialOnsets,
-        };
+      if (bundledLoadReqRef.current !== reqId) return;
 
-        await hydrateTrackWithPublicAndDb(
-          '166.m4a',
-          decodedData,
-          audioCtx,
-          fallbackMeta,
-          async () => {
+      const fallbackMeta: AudioMetadata = {
+        fileName: combo.fileName,
+        sampleRate: decodedData.sampleRate,
+        duration: decodedData.duration,
+        ...(initialOnsets ? { onsets: initialOnsets } : {}),
+      };
+
+      await hydrateTrackWithPublicAndDb(
+        combo.fileName,
+        decodedData,
+        audioCtx,
+        fallbackMeta,
+        async () => {
+          if (combo.id === '166') {
+            const fallbackOnsets = initialOnsets ?? (await detectOnsets(decodedData));
+            setAudioMeta({
+              fileName: combo.fileName,
+              sampleRate: decodedData.sampleRate,
+              duration: decodedData.duration,
+              onsets: fallbackOnsets,
+            });
             setSync((s) => ({
               ...s,
               bpm: 96.0,
               offset: 0.16,
             }));
+          } else {
+            const result = await analyzeAudio(decodedData);
+            const onsets = await detectOnsets(decodedData);
+            setAudioMeta({
+              fileName: combo.fileName,
+              sampleRate: decodedData.sampleRate,
+              duration: decodedData.duration,
+              onsets,
+            });
+            setSync((s) => ({
+              ...s,
+              bpm: result.bpm,
+              offset: Number(result.offset.toFixed(3)),
+            }));
           }
-        );
-      } catch (e) {
-        console.error('Failed to load default audio', e);
+        }
+      );
+
+      if (bundledLoadReqRef.current === reqId && !options?.isInitial) {
+        setProjectStatus({ type: 'ok', text: `Loaded StepSync: ${combo.label}` });
+      }
+    } catch (e) {
+      console.error(`Failed to load StepSync combo ${combo.id}`, e);
+      if (bundledLoadReqRef.current === reqId && !options?.isInitial) {
+        setProjectStatus({ type: 'error', text: `Failed to load StepSync: ${combo.label}` });
+      }
+    } finally {
+      if (audioCtx) {
+        audioCtx.close().catch(() => {});
+      }
+      if (bundledLoadReqRef.current === reqId) {
+        setLoadingStepSyncId(null);
+      }
+    }
+  };
+
+  useEffect(() => {
+    loadBundledStepSyncCombo('166', { isInitial: true });
+  }, []);
+
+  useEffect(() => {
+    if (!stepSyncMenuOpen) return;
+    const handlePointerDown = (e: MouseEvent) => {
+      if (stepSyncMenuRef.current && !stepSyncMenuRef.current.contains(e.target as Node)) {
+        setStepSyncMenuOpen(false);
       }
     };
-    loadDefaultAudio();
-  }, []);
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setStepSyncMenuOpen(false);
+    };
+    document.addEventListener('mousedown', handlePointerDown);
+    window.addEventListener('keydown', handleEscape);
+    return () => {
+      document.removeEventListener('mousedown', handlePointerDown);
+      window.removeEventListener('keydown', handleEscape);
+    };
+  }, [stepSyncMenuOpen]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -1814,6 +1933,70 @@ Follow the syntax format strictly:
                         className="hidden"
                       />
                     </label>
+                    <div ref={stepSyncMenuRef} className="relative inline-flex">
+                      <button
+                        type="button"
+                        onClick={() => setStepSyncMenuOpen((v) => !v)}
+                        disabled={Boolean(loadingStepSyncId)}
+                        className={cn(
+                          'inline-flex items-center gap-1 px-1.5 py-0.5 rounded-sm transition-colors whitespace-nowrap shrink-0',
+                          stepSyncMenuOpen
+                            ? 'bg-white/10 text-emerald-300'
+                            : 'hover:bg-white/[0.06] text-gray-300 hover:text-white',
+                          loadingStepSyncId && 'opacity-60 cursor-wait'
+                        )}
+                        title="Load a bundled 4-file StepSync combo (audio, drums stem, project JSON, spectral cache)"
+                      >
+                        {loadingStepSyncId ? (
+                          <Loader2 className="w-3 h-3 animate-spin" />
+                        ) : (
+                          <Layers className="w-3 h-3" />
+                        )}
+                        <span>{loadingStepSyncId ? `Loading ${loadingStepSyncId}…` : 'Load StepSync'}</span>
+                        <ChevronDown
+                          className={cn(
+                            'w-3 h-3 transition-transform',
+                            stepSyncMenuOpen && 'rotate-180'
+                          )}
+                        />
+                      </button>
+                      {stepSyncMenuOpen && (
+                        <div className="absolute right-0 top-full mt-1 z-40 min-w-[172px] rounded-md bg-gray-900 border border-white/10 shadow-xl py-1">
+                          <div className="px-2.5 py-1 text-[10px] uppercase tracking-wider text-gray-500 font-semibold">
+                            StepSync Combos
+                          </div>
+                          {BUNDLED_STEPSYNC_COMBOS.map((combo) => {
+                            const isActive = audioMeta?.fileName === combo.fileName;
+                            return (
+                              <button
+                                key={combo.id}
+                                type="button"
+                                onClick={() => loadBundledStepSyncCombo(combo.id)}
+                                className={cn(
+                                  'w-full px-2.5 py-1.5 text-left text-xs flex items-center justify-between gap-3 transition-colors',
+                                  isActive
+                                    ? 'bg-emerald-500/15 text-emerald-300'
+                                    : 'text-gray-200 hover:bg-white/[0.06] hover:text-white'
+                                )}
+                              >
+                                <span className="inline-flex items-center gap-1.5 font-mono font-medium">
+                                  <Check
+                                    className={cn(
+                                      'w-3 h-3',
+                                      isActive ? 'opacity-100 text-emerald-400' : 'opacity-0'
+                                    )}
+                                  />
+                                  {combo.label}
+                                </span>
+                                <span className="text-[11px] font-mono text-gray-400 tabular-nums">
+                                  {combo.detail}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </div>
 
