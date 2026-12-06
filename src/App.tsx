@@ -202,9 +202,17 @@ export default function App() {
     }
     return 20;
   });
+  const [draftFontPx, setDraftFontPx] = useState<number>(rootFontPx);
+  const [isDraggingFont, setIsDraggingFont] = useState(false);
+  const draftFontPxRef = useRef<number>(rootFontPx);
+  const isDraggingFontRef = useRef(false);
 
   useEffect(() => {
     document.documentElement.style.fontSize = `${rootFontPx}px`;
+    if (!isDraggingFontRef.current) {
+      draftFontPxRef.current = rootFontPx;
+      setDraftFontPx(rootFontPx);
+    }
     try {
       localStorage.setItem('stepsync-root-font-px', String(rootFontPx));
     } catch {
@@ -1769,10 +1777,10 @@ Follow the syntax format strictly:
   }, [rawEvents, autoQuantize, delayCompensation, sync.bpm, sync.offset, bandEnvelopes]);
 
   return (
-    <div className="min-h-screen bg-[#0b0c0e] text-gray-100 font-sans p-2 md:p-3">
+    <div className="min-h-screen bg-[#0b0c0e] text-gray-100 font-sans px-2 pb-2 md:px-3 md:pb-3">
       <div className="max-w-7xl mx-auto space-y-2">
-        {/* Header */}
-        <header className="flex flex-wrap items-center justify-between gap-2 pb-0.5">
+        {/* Sticky Top Bar (Play/Seek & Navigation stay locked while scrolling) */}
+        <header className="sticky top-0 z-40 -mx-2 md:-mx-3 px-2 md:px-3 py-1.5 bg-[#0b0c0e]/95 backdrop-blur-md border-b border-white/[0.08] flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-1.5 shrink-0">
             <Activity className="w-5 h-5 text-emerald-400 shrink-0" />
             <h1 className="text-base font-semibold tracking-tight whitespace-nowrap">StepSync</h1>
@@ -1790,8 +1798,8 @@ Follow the syntax format strictly:
 
           <div className="flex items-center gap-2 shrink-0">
             <label
-              className="inline-flex items-center gap-1.5 text-xs text-gray-400 whitespace-nowrap"
-              title="Adjust global text size across the entire interface (min 18px–28px root scale)"
+              className="relative inline-flex items-center gap-1.5 text-xs text-gray-400 whitespace-nowrap select-none"
+              title="Drag to pick text size (applies cleanly on release so the slider never shifts under your pointer)"
             >
               <span className="font-medium text-gray-300">Size</span>
               <input
@@ -1799,14 +1807,46 @@ Follow the syntax format strictly:
                 min={18}
                 max={28}
                 step={1}
-                value={rootFontPx}
-                onChange={(e) => setRootFontPx(parseInt(e.target.value, 10))}
+                value={draftFontPx}
+                onPointerDown={() => {
+                  isDraggingFontRef.current = true;
+                  setIsDraggingFont(true);
+                  const commit = () => {
+                    if (!isDraggingFontRef.current) return;
+                    isDraggingFontRef.current = false;
+                    setIsDraggingFont(false);
+                    setRootFontPx(draftFontPxRef.current);
+                  };
+                  window.addEventListener('pointerup', commit, { once: true });
+                  window.addEventListener('pointercancel', commit, { once: true });
+                }}
+                onChange={(e) => {
+                  const next = parseInt(e.target.value, 10);
+                  draftFontPxRef.current = next;
+                  setDraftFontPx(next);
+                  if (!isDraggingFontRef.current) {
+                    setRootFontPx(next);
+                  }
+                }}
                 aria-label="Global text size"
-                className="w-16 accent-emerald-400 cursor-pointer"
+                className="w-[76px] accent-emerald-400 cursor-pointer"
               />
-              <span className="font-mono tabular-nums text-emerald-400 w-9 text-right">
-                {Math.round(rootFontPx * 0.75)}px+
+              <span
+                className={cn(
+                  'font-mono tabular-nums w-[40px] text-right transition-colors',
+                  isDraggingFont ? 'text-amber-300 font-semibold' : 'text-emerald-400'
+                )}
+              >
+                {Math.round(draftFontPx * 0.75)}px+
               </span>
+              {isDraggingFont && (
+                <span
+                  className="pointer-events-none absolute top-full right-0 mt-1.5 z-50 px-2 py-0.5 rounded-sm bg-black/95 border border-emerald-500/40 text-gray-100 shadow-lg whitespace-nowrap"
+                  style={{ fontSize: `${Math.round(draftFontPx * 0.75)}px`, lineHeight: 1.2 }}
+                >
+                  Aa {Math.round(draftFontPx * 0.75)}px
+                </span>
+              )}
             </label>
 
             <div className="inline-flex items-center gap-0.5 shrink-0">

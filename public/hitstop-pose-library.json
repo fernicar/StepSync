@@ -1,0 +1,6749 @@
+{
+  "version": 1,
+  "performers": {
+    "white": {
+      "role": "white",
+      "restPose": {
+        "id": "restPose",
+        "label": "Resting Guard Pose",
+        "pose": {
+          "hipShiftX": 0,
+          "hipShiftY": 0,
+          "torsoAngle": 0.05,
+          "twist": -1.08,
+          "leftFoot": {
+            "x": -0.375,
+            "y": 0.84
+          },
+          "rightFoot": {
+            "x": 0.375,
+            "y": 0.84
+          },
+          "leftHand": {
+            "x": 0.094,
+            "y": -0.1151
+          },
+          "rightHand": {
+            "x": 0.4042,
+            "y": -0.5522
+          },
+          "bendSigns": {
+            "leftLeg": -1,
+            "rightLeg": -1,
+            "leftArm": 1,
+            "rightArm": 1
+          }
+        },
+        "customized": true
+      },
+      "strikes": {
+        "sideKick": {
+          "style": "sideKick",
+          "band": "kick",
+          "label": "Side Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0639,
+            "hipShiftY": -0.0544,
+            "torsoAngle": -0.14,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.3869,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.2,
+              "y": 0.18
+            },
+            "leftHand": {
+              "x": 0.2421,
+              "y": -0.6048
+            },
+            "rightHand": {
+              "x": 0.0792,
+              "y": -0.279
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0537,
+            "hipShiftY": -0.0137,
+            "torsoAngle": -0.6501,
+            "twist": 0.55,
+            "leftFoot": {
+              "x": -0.3914,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9945,
+              "y": 0.1045
+            },
+            "leftHand": {
+              "x": -0.4095,
+              "y": -0.5369
+            },
+            "rightHand": {
+              "x": 0.4593,
+              "y": -0.2202
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.3589,
+              "y": 0.1649
+            },
+            "midControl": {
+              "x": 0.7267,
+              "y": 0.0647
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "risingKick": {
+          "style": "risingKick",
+          "band": "kick",
+          "label": "Rising Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.1623,
+            "hipShiftY": 0.0632,
+            "torsoAngle": 0.2004,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": 0.2466,
+              "y": 0.3997
+            },
+            "rightFoot": {
+              "x": 0.3054,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.0837,
+              "y": -0.0754
+            },
+            "rightHand": {
+              "x": 0.6765,
+              "y": -0.4464
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0854,
+            "hipShiftY": -0.1359,
+            "torsoAngle": -0.2752,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": 0.0294,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9887,
+              "y": -0.1252
+            },
+            "leftHand": {
+              "x": 0.4819,
+              "y": -0.7541
+            },
+            "rightHand": {
+              "x": -0.1652,
+              "y": 0.1237
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.7337,
+              "y": 0.5876
+            },
+            "midControl": {
+              "x": 1.0881,
+              "y": 0.1933
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "axeDropKick": {
+          "style": "axeDropKick",
+          "band": "kick",
+          "label": "Axe Drop Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 10,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1.35,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.0492,
+            "hipShiftY": -0.1042,
+            "torsoAngle": 0.0217,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.1425,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.6538,
+              "y": -0.7767
+            },
+            "leftHand": {
+              "x": 0.3597,
+              "y": -0.6003
+            },
+            "rightHand": {
+              "x": -0.1425,
+              "y": 0.0242
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0582,
+            "hipShiftY": -0.1042,
+            "torsoAngle": 0.2,
+            "twist": 0.35,
+            "leftFoot": {
+              "x": -0.1425,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9796,
+              "y": 0.1871
+            },
+            "leftHand": {
+              "x": 0.3281,
+              "y": 0.1011
+            },
+            "rightHand": {
+              "x": 0.3371,
+              "y": -0.1976
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6719,
+              "y": -0.7541
+            },
+            "midControl": {
+              "x": 1.0339,
+              "y": -0.4148
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "roundhouseKick": {
+          "style": "roundhouseKick",
+          "band": "kick",
+          "label": "Roundhouse Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 2,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.168,
+            "hipShiftY": -0.0499,
+            "torsoAngle": -0.12,
+            "twist": -0.45,
+            "leftFoot": {
+              "x": -0.2059,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.14,
+              "y": -0.04
+            },
+            "leftHand": {
+              "x": 0.094,
+              "y": -0.1151
+            },
+            "rightHand": {
+              "x": 0.4042,
+              "y": -0.5522
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0809,
+            "hipShiftY": -0.0589,
+            "torsoAngle": -0.39,
+            "twist": 0.85,
+            "leftFoot": {
+              "x": -0.2014,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9994,
+              "y": 0.0349
+            },
+            "leftHand": {
+              "x": -0.2285,
+              "y": -0.0256
+            },
+            "rightHand": {
+              "x": 0.2828,
+              "y": -0.5414
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6448,
+              "y": 0.684
+            },
+            "midControl": {
+              "x": 1.1595,
+              "y": 0.4849
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "spinningKick": {
+          "style": "spinningKick",
+          "band": "kick",
+          "label": "Spinning Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -5,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1997,
+            "hipShiftY": -0.0951,
+            "torsoAngle": -0.16,
+            "twist": -0.95,
+            "leftFoot": {
+              "x": -0.1968,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": -0.5769,
+              "y": 0.3681
+            },
+            "leftHand": {
+              "x": 0.094,
+              "y": -0.1151
+            },
+            "rightHand": {
+              "x": 0.4042,
+              "y": -0.5522
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.14,
+            "hipShiftY": -0.08,
+            "torsoAngle": -0.5,
+            "twist": 1.06,
+            "leftFoot": {
+              "x": -0.04,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9744,
+              "y": -0.225
+            },
+            "leftHand": {
+              "x": -0.18,
+              "y": -0.24
+            },
+            "rightHand": {
+              "x": 0.16,
+              "y": -0.42
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.586,
+              "y": 0.3726
+            },
+            "midControl": {
+              "x": 0.509,
+              "y": 0.5038
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "scissorsKick": {
+          "style": "scissorsKick",
+          "band": "kick",
+          "label": "Scissors Open Kick",
+          "limb": "bothLegs",
+          "defaultAngleDeg": -3,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.1,
+            "torsoAngle": -0.1,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": 0.14,
+              "y": 0.42
+            },
+            "rightFoot": {
+              "x": -0.1,
+              "y": 0.44
+            },
+            "leftHand": {
+              "x": -0.0882,
+              "y": -0.1025
+            },
+            "rightHand": {
+              "x": 0.24,
+              "y": -0.18
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0447,
+            "hipShiftY": -0.2128,
+            "torsoAngle": -0.36,
+            "twist": 0.65,
+            "leftFoot": {
+              "x": -0.8484,
+              "y": -0.0482
+            },
+            "rightFoot": {
+              "x": 0.9877,
+              "y": -0.1564
+            },
+            "leftHand": {
+              "x": -0.2511,
+              "y": -0.3107
+            },
+            "rightHand": {
+              "x": 0.3824,
+              "y": -0.8763
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.24,
+              "y": 0.18
+            },
+            "midControl": {
+              "x": 0.7036,
+              "y": 0.1418
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "lowSweepKick": {
+          "style": "lowSweepKick",
+          "band": "kick",
+          "label": "Low Sweep Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 16,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0911,
+            "hipShiftY": 0.3347,
+            "torsoAngle": 0.0832,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.2557,
+              "y": 0.6079
+            },
+            "rightFoot": {
+              "x": 0.2285,
+              "y": 0.6848
+            },
+            "leftHand": {
+              "x": 0.3869,
+              "y": -0.1252
+            },
+            "rightHand": {
+              "x": 0.0928,
+              "y": 0.169
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": -0.0142,
+            "hipShiftY": 0.285,
+            "torsoAngle": -0.9342,
+            "twist": 0.62,
+            "leftFoot": {
+              "x": -0.2557,
+              "y": 0.5988
+            },
+            "rightFoot": {
+              "x": 0.9661,
+              "y": 0.2595
+            },
+            "leftHand": {
+              "x": -0.5679,
+              "y": 0.816
+            },
+            "rightHand": {
+              "x": -0.3643,
+              "y": 0.7934
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1013,
+              "y": 0.7245
+            },
+            "midControl": {
+              "x": 0.6538,
+              "y": 0.6531
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "backKick": {
+          "style": "backKick",
+          "band": "kick",
+          "label": "Back Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0413,
+            "hipShiftY": -0.0861,
+            "torsoAngle": -0.3483,
+            "twist": -0.5,
+            "leftFoot": {
+              "x": -0.1606,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.0068,
+              "y": 0.2549
+            },
+            "leftHand": {
+              "x": -0.1109,
+              "y": -0.1387
+            },
+            "rightHand": {
+              "x": -0.6176,
+              "y": -0.0573
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0266,
+            "hipShiftY": -0.1087,
+            "torsoAngle": -0.5,
+            "twist": -0.95,
+            "leftFoot": {
+              "x": -0.1516,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9945,
+              "y": 0.1045
+            },
+            "leftHand": {
+              "x": -0.3688,
+              "y": -0.6093
+            },
+            "rightHand": {
+              "x": 0.4955,
+              "y": -0.2383
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0249,
+              "y": 0.2821
+            },
+            "midControl": {
+              "x": 0.6448,
+              "y": 0.2821
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "flyingKick": {
+          "style": "flyingKick",
+          "band": "kick",
+          "label": "Flying Side Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.14,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.3597,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.3597,
+              "y": 0.4314
+            },
+            "leftHand": {
+              "x": -0.7398,
+              "y": -0.4283
+            },
+            "rightHand": {
+              "x": 0.4683,
+              "y": -0.2745
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.108,
+            "hipShiftY": -0.2445,
+            "torsoAngle": -0.4812,
+            "twist": 0.72,
+            "leftFoot": {
+              "x": 0.1968,
+              "y": 0.1373
+            },
+            "rightFoot": {
+              "x": 1.052,
+              "y": -0.0528
+            },
+            "leftHand": {
+              "x": -0.2421,
+              "y": -0.9351
+            },
+            "rightHand": {
+              "x": 0.5814,
+              "y": -0.3605
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.24,
+              "y": 0.18
+            },
+            "midControl": {
+              "x": 0.6991,
+              "y": 0.1011
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "supermanPunch": {
+          "style": "supermanPunch",
+          "band": "snare",
+          "label": "Superman Punch",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1,
+            "hipShiftY": 0.07,
+            "torsoAngle": -0.18,
+            "twist": -0.5,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.18,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.10633484162895926,
+              "y": -0.07085972850678743
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2664,
+            "hipShiftY": -0.2309,
+            "torsoAngle": 0.58,
+            "twist": 0.95,
+            "leftFoot": {
+              "x": 0.6222,
+              "y": 0.4224
+            },
+            "rightFoot": {
+              "x": -0.1018,
+              "y": 0.1418
+            },
+            "leftHand": {
+              "x": 0.3914,
+              "y": -0.374
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.26,
+              "y": -0.14
+            },
+            "midControl": {
+              "x": 0.4173,
+              "y": -0.1923
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "dragonLunge": {
+          "style": "dragonLunge",
+          "band": "snare",
+          "label": "Dragon Lunge",
+          "limb": "rightArm",
+          "defaultAngleDeg": -2,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.15,
+            "twist": -0.65,
+            "leftFoot": {
+              "x": -0.48,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.48,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.18,
+              "y": 0.12
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.3207,
+            "hipShiftY": 0.36,
+            "torsoAngle": 0.48,
+            "twist": 1.04,
+            "leftFoot": {
+              "x": -0.3145,
+              "y": 0.6531
+            },
+            "rightFoot": {
+              "x": 0.81,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.1606,
+              "y": 0.1871
+            },
+            "rightHand": {
+              "x": 0.9994,
+              "y": -0.0349
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0323,
+              "y": 0.0921
+            },
+            "midControl": {
+              "x": 0.5658,
+              "y": -0.0414
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "doublePalm": {
+          "style": "doublePalm",
+          "band": "snare",
+          "label": "Double Palm",
+          "limb": "bothArms",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.18,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.2059,
+              "y": -0.0392
+            },
+            "rightHand": {
+              "x": -0.0294,
+              "y": -0.0347
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.25,
+            "hipShiftY": 0.14,
+            "torsoAngle": 0.36,
+            "twist": 0.28,
+            "leftFoot": {
+              "x": -0.16,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.72,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.9226,
+              "y": -0.1148
+            },
+            "rightHand": {
+              "x": 1.0726,
+              "y": -0.0248
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0812,
+              "y": -0.1602
+            },
+            "midControl": {
+              "x": 0.5894,
+              "y": -0.185
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "overheadSnap": {
+          "style": "overheadSnap",
+          "band": "snare",
+          "label": "Overhead Snap",
+          "limb": "rightArm",
+          "defaultAngleDeg": -8,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.04,
+            "hipShiftY": -0.17,
+            "torsoAngle": -0.24,
+            "twist": -0.55,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.24,
+              "y": -0.82
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.22,
+            "hipShiftY": 0.12,
+            "torsoAngle": 0.44,
+            "twist": 0.88,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.16,
+              "y": -0.06
+            },
+            "rightHand": {
+              "x": 0.9903,
+              "y": -0.1392
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.0158,
+              "y": -0.7632
+            },
+            "midControl": {
+              "x": 1.1391,
+              "y": -0.4697
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "straightCross": {
+          "style": "straightCross",
+          "band": "snare",
+          "label": "Straight Cross",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.14,
+            "twist": -0.65,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.1109,
+              "y": -0.3967
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.24,
+            "hipShiftY": 0.04,
+            "torsoAngle": 0.3,
+            "twist": 0.98,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.14,
+              "y": -0.18
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.22,
+              "y": -0.3632
+            },
+            "midControl": {
+              "x": 0.6573,
+              "y": -0.3039
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "hookPunch": {
+          "style": "hookPunch",
+          "band": "snare",
+          "label": "Power Hook",
+          "limb": "rightArm",
+          "defaultAngleDeg": -5,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.07,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.15,
+            "twist": -0.6,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.05,
+              "y": -0.66
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.22,
+            "hipShiftY": 0.06,
+            "torsoAngle": 0.28,
+            "twist": 1,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.14,
+              "y": -0.18
+            },
+            "rightHand": {
+              "x": 0.9962,
+              "y": -0.0872
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.3009,
+              "y": -0.6003
+            },
+            "midControl": {
+              "x": 0.8891,
+              "y": -0.5188
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "spinningBackfist": {
+          "style": "spinningBackfist",
+          "band": "snare",
+          "label": "Spinning Backfist",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1047,
+            "hipShiftY": 0.1583,
+            "torsoAngle": -0.22,
+            "twist": 0.7,
+            "leftFoot": {
+              "x": -0.3462,
+              "y": 0.6305
+            },
+            "rightFoot": {
+              "x": 0.0249,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2285,
+              "y": 0.1599
+            },
+            "rightHand": {
+              "x": -0.5588,
+              "y": -0.1614
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.45,
+            "hipShiftY": 0.208,
+            "torsoAngle": -0.3621,
+            "twist": -0.92,
+            "leftFoot": {
+              "x": 0.5136,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": -0.129,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.2195,
+              "y": 0.1147
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.5543,
+              "y": -0.184
+            },
+            "midControl": {
+              "x": 0.6584,
+              "y": -0.3288
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "palmThrust": {
+          "style": "palmThrust",
+          "band": "snare",
+          "label": "Palm Thrust",
+          "limb": "rightArm",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0458,
+            "hipShiftY": 0.0723,
+            "torsoAngle": -0.08,
+            "twist": -0.4,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2511,
+              "y": -0.5731
+            },
+            "rightHand": {
+              "x": -0.0204,
+              "y": -0.1116
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2528,
+            "hipShiftY": 0.1492,
+            "torsoAngle": 0.2,
+            "twist": 0.72,
+            "leftFoot": {
+              "x": -0.2,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.68,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.3778,
+              "y": -0.0844
+            },
+            "rightHand": {
+              "x": 0.9976,
+              "y": -0.0698
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.0792,
+              "y": -0.0844
+            },
+            "midControl": {
+              "x": 0.7851,
+              "y": -0.2428
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "leadJab": {
+          "style": "leadJab",
+          "band": "snare",
+          "label": "Lead Jab",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.04,
+            "hipShiftY": 0.03,
+            "torsoAngle": -0.08,
+            "twist": -0.35,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.1335,
+              "y": -0.4012
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2347,
+            "hipShiftY": 0.0632,
+            "torsoAngle": 0.22,
+            "twist": 0.65,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.5724,
+              "y": -0.3605
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.22,
+              "y": -0.3632
+            },
+            "midControl": {
+              "x": 0.6573,
+              "y": -0.3039
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "knifeHand": {
+          "style": "knifeHand",
+          "band": "hat",
+          "label": "Knife Hand",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.01,
+            "torsoAngle": -0.1754,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.4095,
+              "y": -0.3107
+            },
+            "rightHand": {
+              "x": -0.05,
+              "y": -0.74
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0085,
+            "hipShiftY": -0.0046,
+            "torsoAngle": 0.5444,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.5633,
+              "y": -0.2066
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0068,
+              "y": -0.7541
+            },
+            "midControl": {
+              "x": 0.7036,
+              "y": -0.7089
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "diagParry": {
+          "style": "diagParry",
+          "band": "hat",
+          "label": "Diagonal Parry",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.1668,
+            "hipShiftY": 0.0225,
+            "torsoAngle": 0.04,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2557,
+              "y": -0.1297
+            },
+            "rightHand": {
+              "x": 0.7986,
+              "y": -0.3469
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2483,
+            "hipShiftY": 0.0994,
+            "torsoAngle": 0.17,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.3281,
+              "y": -0.0166
+            },
+            "rightHand": {
+              "x": 0.7262,
+              "y": -0.6274
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6493,
+              "y": -0.1568
+            },
+            "midControl": {
+              "x": 1.0882,
+              "y": -0.3062
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "diagJab": {
+          "style": "diagJab",
+          "band": "hat",
+          "label": "Diagonal Jab",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.01,
+            "torsoAngle": -0.3452,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.405,
+              "y": -0.3333
+            },
+            "rightHand": {
+              "x": 0.14,
+              "y": -0.42
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.15,
+            "hipShiftY": -0.05,
+            "torsoAngle": 0.17,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1606,
+              "y": -0.4148
+            },
+            "midControl": {
+              "x": 0.6357,
+              "y": -0.5188
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "elbowSlash": {
+          "style": "elbowSlash",
+          "band": "hat",
+          "label": "Elbow Slash",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.168,
+            "hipShiftY": 0.0451,
+            "torsoAngle": 0.04,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.491,
+              "y": -0.3243
+            },
+            "rightHand": {
+              "x": 0.0566,
+              "y": -0.6636
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.1261,
+            "hipShiftY": 0.0089,
+            "torsoAngle": 0.17,
+            "twist": 0.68,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0656,
+              "y": -0.6636
+            },
+            "midControl": {
+              "x": 0.6855,
+              "y": -0.7541
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "shoryukenUppercut": {
+          "style": "shoryukenUppercut",
+          "band": "tom",
+          "label": "Rising Uppercut",
+          "limb": "rightArm",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0,
+            "hipShiftY": 0.16,
+            "torsoAngle": 0,
+            "twist": -0.55,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.12,
+              "y": 0.24
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.06,
+            "hipShiftY": -0.19,
+            "torsoAngle": -0.18,
+            "twist": 0.85,
+            "leftFoot": {
+              "x": -0.24,
+              "y": 0.76
+            },
+            "rightFoot": {
+              "x": 0.25,
+              "y": 0
+            },
+            "leftHand": {
+              "x": 0,
+              "y": -0.08
+            },
+            "rightHand": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1244,
+              "y": 0.2187
+            },
+            "midControl": {
+              "x": 0.319,
+              "y": -0.822
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "skySlam": {
+          "style": "skySlam",
+          "band": "tom",
+          "label": "Double Sky Slam",
+          "limb": "bothArms",
+          "defaultAngleDeg": -90,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1997,
+            "hipShiftY": 0.0723,
+            "torsoAngle": 0,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.0204,
+              "y": -0.193
+            },
+            "rightHand": {
+              "x": 0.22,
+              "y": -0.18
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0,
+            "hipShiftY": -0.14,
+            "torsoAngle": -0.3893,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.78
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": -0.075,
+              "y": -0.99
+            },
+            "rightHand": {
+              "x": 0.075,
+              "y": -0.99
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1804,
+              "y": -0.3276
+            },
+            "midControl": {
+              "x": 0.1402,
+              "y": -0.7338
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "risingSkyKick": {
+          "style": "risingSkyKick",
+          "band": "tom",
+          "label": "Rising Sky Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1454,
+            "hipShiftY": 0.0542,
+            "torsoAngle": 0,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.2104,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.22,
+              "y": 0.36
+            },
+            "leftHand": {
+              "x": 0.2828,
+              "y": -0.2247
+            },
+            "rightHand": {
+              "x": 0.28,
+              "y": 0.16
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": -0.1725,
+            "hipShiftY": -0.1449,
+            "torsoAngle": -0.512,
+            "twist": 0.5,
+            "leftFoot": {
+              "x": -0.1,
+              "y": 0.79
+            },
+            "rightFoot": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "leftHand": {
+              "x": -0.4005,
+              "y": -0.8582
+            },
+            "rightHand": {
+              "x": -0.31,
+              "y": 0.1916
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.2873,
+              "y": 0.3138
+            },
+            "midControl": {
+              "x": 0.3281,
+              "y": -0.9306
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "hammerFist": {
+          "style": "hammerFist",
+          "band": "tom",
+          "label": "Hammer Fist",
+          "limb": "rightArm",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.16,
+            "twist": -0.6,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.22,
+              "y": -0.7
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.08,
+            "hipShiftY": -0.15,
+            "torsoAngle": 0.2,
+            "twist": 0.78,
+            "leftFoot": {
+              "x": -0.28,
+              "y": 0.78
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.2466,
+              "y": -0.6817
+            },
+            "midControl": {
+              "x": -0.1199,
+              "y": -0.9894
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        }
+      },
+      "taunts": {
+        "taunt0": {
+          "id": "taunt0",
+          "label": "Crossed Arms Watch",
+          "pose": {
+            "hipShiftX": -0.0191,
+            "hipShiftY": -0.119,
+            "torsoAngle": -0.2123,
+            "twist": 0.18,
+            "leftFoot": {
+              "x": -0.2076,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.2076,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.0546,
+              "y": -0.4036
+            },
+            "rightHand": {
+              "x": -0.1508,
+              "y": -0.3031
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "taunt1": {
+          "id": "taunt1",
+          "label": "Beckoning Taunt",
+          "pose": {
+            "hipShiftX": -0.055,
+            "hipShiftY": 0,
+            "torsoAngle": -0.1,
+            "twist": 0.18,
+            "leftFoot": {
+              "x": -0.36,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.3125,
+              "y": 0.2039
+            },
+            "rightHand": {
+              "x": 0.2863,
+              "y": -0.574
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "taunt2": {
+          "id": "taunt2",
+          "label": "Focused Charge Stance",
+          "pose": {
+            "hipShiftX": 0.1033,
+            "hipShiftY": 0.2044,
+            "torsoAngle": 0.14,
+            "twist": 0.42,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.177,
+              "y": 0.1252
+            },
+            "rightHand": {
+              "x": 0.6883,
+              "y": 0.1995
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        }
+      }
+    },
+    "paleBlue": {
+      "role": "paleBlue",
+      "restPose": {
+        "id": "restPose",
+        "label": "Resting Guard Pose",
+        "pose": {
+          "hipShiftX": 0,
+          "hipShiftY": 0,
+          "torsoAngle": 0.05,
+          "twist": -1.08,
+          "leftFoot": {
+            "x": -0.375,
+            "y": 0.84
+          },
+          "rightFoot": {
+            "x": 0.375,
+            "y": 0.84
+          },
+          "leftHand": {
+            "x": 0.094,
+            "y": -0.1151
+          },
+          "rightHand": {
+            "x": 0.4042,
+            "y": -0.5522
+          },
+          "bendSigns": {
+            "leftLeg": -1,
+            "rightLeg": -1,
+            "leftArm": 1,
+            "rightArm": 1
+          }
+        },
+        "customized": true
+      },
+      "strikes": {
+        "sideKick": {
+          "style": "sideKick",
+          "band": "kick",
+          "label": "Side Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0639,
+            "hipShiftY": -0.0544,
+            "torsoAngle": -0.14,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.3869,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.2,
+              "y": 0.18
+            },
+            "leftHand": {
+              "x": 0.2421,
+              "y": -0.6048
+            },
+            "rightHand": {
+              "x": 0.0792,
+              "y": -0.279
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0537,
+            "hipShiftY": -0.0137,
+            "torsoAngle": -0.6501,
+            "twist": 0.55,
+            "leftFoot": {
+              "x": -0.3914,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9945,
+              "y": 0.1045
+            },
+            "leftHand": {
+              "x": -0.4095,
+              "y": -0.5369
+            },
+            "rightHand": {
+              "x": 0.4593,
+              "y": -0.2202
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.3589,
+              "y": 0.1649
+            },
+            "midControl": {
+              "x": 0.7267,
+              "y": 0.0647
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "risingKick": {
+          "style": "risingKick",
+          "band": "kick",
+          "label": "Rising Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.1623,
+            "hipShiftY": 0.0632,
+            "torsoAngle": 0.2004,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": 0.2466,
+              "y": 0.3997
+            },
+            "rightFoot": {
+              "x": 0.3054,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.0837,
+              "y": -0.0754
+            },
+            "rightHand": {
+              "x": 0.6765,
+              "y": -0.4464
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0854,
+            "hipShiftY": -0.1359,
+            "torsoAngle": -0.2752,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": 0.0294,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9887,
+              "y": -0.1252
+            },
+            "leftHand": {
+              "x": 0.4819,
+              "y": -0.7541
+            },
+            "rightHand": {
+              "x": -0.1652,
+              "y": 0.1237
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.7337,
+              "y": 0.5876
+            },
+            "midControl": {
+              "x": 1.0881,
+              "y": 0.1933
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "axeDropKick": {
+          "style": "axeDropKick",
+          "band": "kick",
+          "label": "Axe Drop Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 10,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1.35,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.0492,
+            "hipShiftY": -0.1042,
+            "torsoAngle": 0.0217,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.1425,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.6538,
+              "y": -0.7767
+            },
+            "leftHand": {
+              "x": 0.3597,
+              "y": -0.6003
+            },
+            "rightHand": {
+              "x": -0.1425,
+              "y": 0.0242
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0582,
+            "hipShiftY": -0.1042,
+            "torsoAngle": 0.2,
+            "twist": 0.35,
+            "leftFoot": {
+              "x": -0.1425,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9796,
+              "y": 0.1871
+            },
+            "leftHand": {
+              "x": 0.3281,
+              "y": 0.1011
+            },
+            "rightHand": {
+              "x": 0.3371,
+              "y": -0.1976
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6719,
+              "y": -0.7541
+            },
+            "midControl": {
+              "x": 1.0339,
+              "y": -0.4148
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "roundhouseKick": {
+          "style": "roundhouseKick",
+          "band": "kick",
+          "label": "Roundhouse Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 2,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.168,
+            "hipShiftY": -0.0499,
+            "torsoAngle": -0.12,
+            "twist": -0.45,
+            "leftFoot": {
+              "x": -0.2059,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.14,
+              "y": -0.04
+            },
+            "leftHand": {
+              "x": 0.094,
+              "y": -0.1151
+            },
+            "rightHand": {
+              "x": 0.4042,
+              "y": -0.5522
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0809,
+            "hipShiftY": -0.0589,
+            "torsoAngle": -0.39,
+            "twist": 0.85,
+            "leftFoot": {
+              "x": -0.2014,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9994,
+              "y": 0.0349
+            },
+            "leftHand": {
+              "x": -0.2285,
+              "y": -0.0256
+            },
+            "rightHand": {
+              "x": 0.2828,
+              "y": -0.5414
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6448,
+              "y": 0.684
+            },
+            "midControl": {
+              "x": 1.1595,
+              "y": 0.4849
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "spinningKick": {
+          "style": "spinningKick",
+          "band": "kick",
+          "label": "Spinning Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -5,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1997,
+            "hipShiftY": -0.0951,
+            "torsoAngle": -0.16,
+            "twist": -0.95,
+            "leftFoot": {
+              "x": -0.1968,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": -0.5769,
+              "y": 0.3681
+            },
+            "leftHand": {
+              "x": 0.094,
+              "y": -0.1151
+            },
+            "rightHand": {
+              "x": 0.4042,
+              "y": -0.5522
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.14,
+            "hipShiftY": -0.08,
+            "torsoAngle": -0.5,
+            "twist": 1.06,
+            "leftFoot": {
+              "x": -0.04,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9744,
+              "y": -0.225
+            },
+            "leftHand": {
+              "x": -0.18,
+              "y": -0.24
+            },
+            "rightHand": {
+              "x": 0.16,
+              "y": -0.42
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.586,
+              "y": 0.3726
+            },
+            "midControl": {
+              "x": 0.509,
+              "y": 0.5038
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "scissorsKick": {
+          "style": "scissorsKick",
+          "band": "kick",
+          "label": "Scissors Open Kick",
+          "limb": "bothLegs",
+          "defaultAngleDeg": -3,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.1,
+            "torsoAngle": -0.1,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": 0.14,
+              "y": 0.42
+            },
+            "rightFoot": {
+              "x": -0.1,
+              "y": 0.44
+            },
+            "leftHand": {
+              "x": -0.0882,
+              "y": -0.1025
+            },
+            "rightHand": {
+              "x": 0.24,
+              "y": -0.18
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0447,
+            "hipShiftY": -0.2128,
+            "torsoAngle": -0.36,
+            "twist": 0.65,
+            "leftFoot": {
+              "x": -0.8484,
+              "y": -0.0482
+            },
+            "rightFoot": {
+              "x": 0.9877,
+              "y": -0.1564
+            },
+            "leftHand": {
+              "x": -0.2511,
+              "y": -0.3107
+            },
+            "rightHand": {
+              "x": 0.3824,
+              "y": -0.8763
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.24,
+              "y": 0.18
+            },
+            "midControl": {
+              "x": 0.7036,
+              "y": 0.1418
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "lowSweepKick": {
+          "style": "lowSweepKick",
+          "band": "kick",
+          "label": "Low Sweep Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 16,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0911,
+            "hipShiftY": 0.3347,
+            "torsoAngle": 0.0832,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.2557,
+              "y": 0.6079
+            },
+            "rightFoot": {
+              "x": 0.2285,
+              "y": 0.6848
+            },
+            "leftHand": {
+              "x": 0.3869,
+              "y": -0.1252
+            },
+            "rightHand": {
+              "x": 0.0928,
+              "y": 0.169
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": -0.0142,
+            "hipShiftY": 0.285,
+            "torsoAngle": -0.9342,
+            "twist": 0.62,
+            "leftFoot": {
+              "x": -0.2557,
+              "y": 0.5988
+            },
+            "rightFoot": {
+              "x": 0.9661,
+              "y": 0.2595
+            },
+            "leftHand": {
+              "x": -0.5679,
+              "y": 0.816
+            },
+            "rightHand": {
+              "x": -0.3643,
+              "y": 0.7934
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1013,
+              "y": 0.7245
+            },
+            "midControl": {
+              "x": 0.6538,
+              "y": 0.6531
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "backKick": {
+          "style": "backKick",
+          "band": "kick",
+          "label": "Back Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0413,
+            "hipShiftY": -0.0861,
+            "torsoAngle": -0.3483,
+            "twist": -0.5,
+            "leftFoot": {
+              "x": -0.1606,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.0068,
+              "y": 0.2549
+            },
+            "leftHand": {
+              "x": -0.1109,
+              "y": -0.1387
+            },
+            "rightHand": {
+              "x": -0.6176,
+              "y": -0.0573
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0266,
+            "hipShiftY": -0.1087,
+            "torsoAngle": -0.5,
+            "twist": -0.95,
+            "leftFoot": {
+              "x": -0.1516,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9945,
+              "y": 0.1045
+            },
+            "leftHand": {
+              "x": -0.3688,
+              "y": -0.6093
+            },
+            "rightHand": {
+              "x": 0.4955,
+              "y": -0.2383
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0249,
+              "y": 0.2821
+            },
+            "midControl": {
+              "x": 0.6448,
+              "y": 0.2821
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "flyingKick": {
+          "style": "flyingKick",
+          "band": "kick",
+          "label": "Flying Side Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.14,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.3597,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.3597,
+              "y": 0.4314
+            },
+            "leftHand": {
+              "x": -0.7398,
+              "y": -0.4283
+            },
+            "rightHand": {
+              "x": 0.4683,
+              "y": -0.2745
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.108,
+            "hipShiftY": -0.2445,
+            "torsoAngle": -0.4812,
+            "twist": 0.72,
+            "leftFoot": {
+              "x": 0.1968,
+              "y": 0.1373
+            },
+            "rightFoot": {
+              "x": 1.052,
+              "y": -0.0528
+            },
+            "leftHand": {
+              "x": -0.2421,
+              "y": -0.9351
+            },
+            "rightHand": {
+              "x": 0.5814,
+              "y": -0.3605
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.24,
+              "y": 0.18
+            },
+            "midControl": {
+              "x": 0.6991,
+              "y": 0.1011
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "supermanPunch": {
+          "style": "supermanPunch",
+          "band": "snare",
+          "label": "Superman Punch",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1,
+            "hipShiftY": 0.07,
+            "torsoAngle": -0.18,
+            "twist": -0.5,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.18,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.10633484162895926,
+              "y": -0.07085972850678743
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2664,
+            "hipShiftY": -0.2309,
+            "torsoAngle": 0.58,
+            "twist": 0.95,
+            "leftFoot": {
+              "x": 0.6222,
+              "y": 0.4224
+            },
+            "rightFoot": {
+              "x": -0.1018,
+              "y": 0.1418
+            },
+            "leftHand": {
+              "x": 0.3914,
+              "y": -0.374
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.26,
+              "y": -0.14
+            },
+            "midControl": {
+              "x": 0.4173,
+              "y": -0.1923
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "dragonLunge": {
+          "style": "dragonLunge",
+          "band": "snare",
+          "label": "Dragon Lunge",
+          "limb": "rightArm",
+          "defaultAngleDeg": -2,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.15,
+            "twist": -0.65,
+            "leftFoot": {
+              "x": -0.48,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.48,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.18,
+              "y": 0.12
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.3207,
+            "hipShiftY": 0.36,
+            "torsoAngle": 0.48,
+            "twist": 1.04,
+            "leftFoot": {
+              "x": -0.3145,
+              "y": 0.6531
+            },
+            "rightFoot": {
+              "x": 0.81,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.1606,
+              "y": 0.1871
+            },
+            "rightHand": {
+              "x": 0.9994,
+              "y": -0.0349
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0323,
+              "y": 0.0921
+            },
+            "midControl": {
+              "x": 0.5658,
+              "y": -0.0414
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "doublePalm": {
+          "style": "doublePalm",
+          "band": "snare",
+          "label": "Double Palm",
+          "limb": "bothArms",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.18,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.2059,
+              "y": -0.0392
+            },
+            "rightHand": {
+              "x": -0.0294,
+              "y": -0.0347
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.25,
+            "hipShiftY": 0.14,
+            "torsoAngle": 0.36,
+            "twist": 0.28,
+            "leftFoot": {
+              "x": -0.16,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.72,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.9226,
+              "y": -0.1148
+            },
+            "rightHand": {
+              "x": 1.0726,
+              "y": -0.0248
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0812,
+              "y": -0.1602
+            },
+            "midControl": {
+              "x": 0.5894,
+              "y": -0.185
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "overheadSnap": {
+          "style": "overheadSnap",
+          "band": "snare",
+          "label": "Overhead Snap",
+          "limb": "rightArm",
+          "defaultAngleDeg": -8,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.04,
+            "hipShiftY": -0.17,
+            "torsoAngle": -0.24,
+            "twist": -0.55,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.24,
+              "y": -0.82
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.22,
+            "hipShiftY": 0.12,
+            "torsoAngle": 0.44,
+            "twist": 0.88,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.16,
+              "y": -0.06
+            },
+            "rightHand": {
+              "x": 0.9903,
+              "y": -0.1392
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.0158,
+              "y": -0.7632
+            },
+            "midControl": {
+              "x": 1.1391,
+              "y": -0.4697
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "straightCross": {
+          "style": "straightCross",
+          "band": "snare",
+          "label": "Straight Cross",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.14,
+            "twist": -0.65,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.1109,
+              "y": -0.3967
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.24,
+            "hipShiftY": 0.04,
+            "torsoAngle": 0.3,
+            "twist": 0.98,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.14,
+              "y": -0.18
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.22,
+              "y": -0.3632
+            },
+            "midControl": {
+              "x": 0.6573,
+              "y": -0.3039
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "hookPunch": {
+          "style": "hookPunch",
+          "band": "snare",
+          "label": "Power Hook",
+          "limb": "rightArm",
+          "defaultAngleDeg": -5,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.07,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.15,
+            "twist": -0.6,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.05,
+              "y": -0.66
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.22,
+            "hipShiftY": 0.06,
+            "torsoAngle": 0.28,
+            "twist": 1,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.14,
+              "y": -0.18
+            },
+            "rightHand": {
+              "x": 0.9962,
+              "y": -0.0872
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.3009,
+              "y": -0.6003
+            },
+            "midControl": {
+              "x": 0.8891,
+              "y": -0.5188
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "spinningBackfist": {
+          "style": "spinningBackfist",
+          "band": "snare",
+          "label": "Spinning Backfist",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1047,
+            "hipShiftY": 0.1583,
+            "torsoAngle": -0.22,
+            "twist": 0.7,
+            "leftFoot": {
+              "x": -0.3462,
+              "y": 0.6305
+            },
+            "rightFoot": {
+              "x": 0.0249,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2285,
+              "y": 0.1599
+            },
+            "rightHand": {
+              "x": -0.5588,
+              "y": -0.1614
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.45,
+            "hipShiftY": 0.208,
+            "torsoAngle": -0.3621,
+            "twist": -0.92,
+            "leftFoot": {
+              "x": 0.5136,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": -0.129,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.2195,
+              "y": 0.1147
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.5543,
+              "y": -0.184
+            },
+            "midControl": {
+              "x": 0.6584,
+              "y": -0.3288
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "palmThrust": {
+          "style": "palmThrust",
+          "band": "snare",
+          "label": "Palm Thrust",
+          "limb": "rightArm",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0458,
+            "hipShiftY": 0.0723,
+            "torsoAngle": -0.08,
+            "twist": -0.4,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2511,
+              "y": -0.5731
+            },
+            "rightHand": {
+              "x": -0.0204,
+              "y": -0.1116
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2528,
+            "hipShiftY": 0.1492,
+            "torsoAngle": 0.2,
+            "twist": 0.72,
+            "leftFoot": {
+              "x": -0.2,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.68,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.3778,
+              "y": -0.0844
+            },
+            "rightHand": {
+              "x": 0.9976,
+              "y": -0.0698
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.0792,
+              "y": -0.0844
+            },
+            "midControl": {
+              "x": 0.7851,
+              "y": -0.2428
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "leadJab": {
+          "style": "leadJab",
+          "band": "snare",
+          "label": "Lead Jab",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.04,
+            "hipShiftY": 0.03,
+            "torsoAngle": -0.08,
+            "twist": -0.35,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.1335,
+              "y": -0.4012
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2347,
+            "hipShiftY": 0.0632,
+            "torsoAngle": 0.22,
+            "twist": 0.65,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.5724,
+              "y": -0.3605
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.22,
+              "y": -0.3632
+            },
+            "midControl": {
+              "x": 0.6573,
+              "y": -0.3039
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "knifeHand": {
+          "style": "knifeHand",
+          "band": "hat",
+          "label": "Knife Hand",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.01,
+            "torsoAngle": -0.1754,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.4095,
+              "y": -0.3107
+            },
+            "rightHand": {
+              "x": -0.05,
+              "y": -0.74
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0085,
+            "hipShiftY": -0.0046,
+            "torsoAngle": 0.5444,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.5633,
+              "y": -0.2066
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0068,
+              "y": -0.7541
+            },
+            "midControl": {
+              "x": 0.7036,
+              "y": -0.7089
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "diagParry": {
+          "style": "diagParry",
+          "band": "hat",
+          "label": "Diagonal Parry",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.1668,
+            "hipShiftY": 0.0225,
+            "torsoAngle": 0.04,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2557,
+              "y": -0.1297
+            },
+            "rightHand": {
+              "x": 0.7986,
+              "y": -0.3469
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2483,
+            "hipShiftY": 0.0994,
+            "torsoAngle": 0.17,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.3281,
+              "y": -0.0166
+            },
+            "rightHand": {
+              "x": 0.7262,
+              "y": -0.6274
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6493,
+              "y": -0.1568
+            },
+            "midControl": {
+              "x": 1.0882,
+              "y": -0.3062
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "diagJab": {
+          "style": "diagJab",
+          "band": "hat",
+          "label": "Diagonal Jab",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.01,
+            "torsoAngle": -0.3452,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.405,
+              "y": -0.3333
+            },
+            "rightHand": {
+              "x": 0.14,
+              "y": -0.42
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.15,
+            "hipShiftY": -0.05,
+            "torsoAngle": 0.17,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1606,
+              "y": -0.4148
+            },
+            "midControl": {
+              "x": 0.6357,
+              "y": -0.5188
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "elbowSlash": {
+          "style": "elbowSlash",
+          "band": "hat",
+          "label": "Elbow Slash",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.168,
+            "hipShiftY": 0.0451,
+            "torsoAngle": 0.04,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.491,
+              "y": -0.3243
+            },
+            "rightHand": {
+              "x": 0.0566,
+              "y": -0.6636
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.1261,
+            "hipShiftY": 0.0089,
+            "torsoAngle": 0.17,
+            "twist": 0.68,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0656,
+              "y": -0.6636
+            },
+            "midControl": {
+              "x": 0.6855,
+              "y": -0.7541
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "shoryukenUppercut": {
+          "style": "shoryukenUppercut",
+          "band": "tom",
+          "label": "Rising Uppercut",
+          "limb": "rightArm",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0,
+            "hipShiftY": 0.16,
+            "torsoAngle": 0,
+            "twist": -0.55,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.12,
+              "y": 0.24
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.06,
+            "hipShiftY": -0.19,
+            "torsoAngle": -0.18,
+            "twist": 0.85,
+            "leftFoot": {
+              "x": -0.24,
+              "y": 0.76
+            },
+            "rightFoot": {
+              "x": 0.25,
+              "y": 0
+            },
+            "leftHand": {
+              "x": 0,
+              "y": -0.08
+            },
+            "rightHand": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1244,
+              "y": 0.2187
+            },
+            "midControl": {
+              "x": 0.319,
+              "y": -0.822
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "skySlam": {
+          "style": "skySlam",
+          "band": "tom",
+          "label": "Double Sky Slam",
+          "limb": "bothArms",
+          "defaultAngleDeg": -90,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1997,
+            "hipShiftY": 0.0723,
+            "torsoAngle": 0,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.0204,
+              "y": -0.193
+            },
+            "rightHand": {
+              "x": 0.22,
+              "y": -0.18
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0,
+            "hipShiftY": -0.14,
+            "torsoAngle": -0.3893,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.78
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": -0.075,
+              "y": -0.99
+            },
+            "rightHand": {
+              "x": 0.075,
+              "y": -0.99
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1804,
+              "y": -0.3276
+            },
+            "midControl": {
+              "x": 0.1402,
+              "y": -0.7338
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "risingSkyKick": {
+          "style": "risingSkyKick",
+          "band": "tom",
+          "label": "Rising Sky Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1454,
+            "hipShiftY": 0.0542,
+            "torsoAngle": 0,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.2104,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.22,
+              "y": 0.36
+            },
+            "leftHand": {
+              "x": 0.2828,
+              "y": -0.2247
+            },
+            "rightHand": {
+              "x": 0.28,
+              "y": 0.16
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": -0.1725,
+            "hipShiftY": -0.1449,
+            "torsoAngle": -0.512,
+            "twist": 0.5,
+            "leftFoot": {
+              "x": -0.1,
+              "y": 0.79
+            },
+            "rightFoot": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "leftHand": {
+              "x": -0.4005,
+              "y": -0.8582
+            },
+            "rightHand": {
+              "x": -0.31,
+              "y": 0.1916
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.2873,
+              "y": 0.3138
+            },
+            "midControl": {
+              "x": 0.3281,
+              "y": -0.9306
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "hammerFist": {
+          "style": "hammerFist",
+          "band": "tom",
+          "label": "Hammer Fist",
+          "limb": "rightArm",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.16,
+            "twist": -0.6,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.22,
+              "y": -0.7
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.08,
+            "hipShiftY": -0.15,
+            "torsoAngle": 0.2,
+            "twist": 0.78,
+            "leftFoot": {
+              "x": -0.28,
+              "y": 0.78
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.2466,
+              "y": -0.6817
+            },
+            "midControl": {
+              "x": -0.1199,
+              "y": -0.9894
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        }
+      },
+      "taunts": {
+        "taunt0": {
+          "id": "taunt0",
+          "label": "Crossed Arms Watch",
+          "pose": {
+            "hipShiftX": -0.0191,
+            "hipShiftY": -0.119,
+            "torsoAngle": -0.2123,
+            "twist": 0.18,
+            "leftFoot": {
+              "x": -0.2076,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.2076,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.0546,
+              "y": -0.4036
+            },
+            "rightHand": {
+              "x": -0.1508,
+              "y": -0.3031
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "taunt1": {
+          "id": "taunt1",
+          "label": "Beckoning Taunt",
+          "pose": {
+            "hipShiftX": -0.055,
+            "hipShiftY": 0,
+            "torsoAngle": -0.1,
+            "twist": 0.18,
+            "leftFoot": {
+              "x": -0.36,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.3125,
+              "y": 0.2039
+            },
+            "rightHand": {
+              "x": 0.2863,
+              "y": -0.574
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "taunt2": {
+          "id": "taunt2",
+          "label": "Focused Charge Stance",
+          "pose": {
+            "hipShiftX": 0.1033,
+            "hipShiftY": 0.2044,
+            "torsoAngle": 0.14,
+            "twist": 0.42,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.177,
+              "y": 0.1252
+            },
+            "rightHand": {
+              "x": 0.6883,
+              "y": 0.1995
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        }
+      }
+    },
+    "deepBlue": {
+      "role": "deepBlue",
+      "restPose": {
+        "id": "restPose",
+        "label": "Resting Guard Pose",
+        "pose": {
+          "hipShiftX": 0,
+          "hipShiftY": 0,
+          "torsoAngle": 0.05,
+          "twist": -1.08,
+          "leftFoot": {
+            "x": -0.375,
+            "y": 0.84
+          },
+          "rightFoot": {
+            "x": 0.375,
+            "y": 0.84
+          },
+          "leftHand": {
+            "x": 0.094,
+            "y": -0.1151
+          },
+          "rightHand": {
+            "x": 0.4042,
+            "y": -0.5522
+          },
+          "bendSigns": {
+            "leftLeg": -1,
+            "rightLeg": -1,
+            "leftArm": 1,
+            "rightArm": 1
+          }
+        },
+        "customized": true
+      },
+      "strikes": {
+        "sideKick": {
+          "style": "sideKick",
+          "band": "kick",
+          "label": "Side Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0639,
+            "hipShiftY": -0.0544,
+            "torsoAngle": -0.14,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.3869,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.2,
+              "y": 0.18
+            },
+            "leftHand": {
+              "x": 0.2421,
+              "y": -0.6048
+            },
+            "rightHand": {
+              "x": 0.0792,
+              "y": -0.279
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0537,
+            "hipShiftY": -0.0137,
+            "torsoAngle": -0.6501,
+            "twist": 0.55,
+            "leftFoot": {
+              "x": -0.3914,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9945,
+              "y": 0.1045
+            },
+            "leftHand": {
+              "x": -0.4095,
+              "y": -0.5369
+            },
+            "rightHand": {
+              "x": 0.4593,
+              "y": -0.2202
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.3589,
+              "y": 0.1649
+            },
+            "midControl": {
+              "x": 0.7267,
+              "y": 0.0647
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "risingKick": {
+          "style": "risingKick",
+          "band": "kick",
+          "label": "Rising Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.1623,
+            "hipShiftY": 0.0632,
+            "torsoAngle": 0.2004,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": 0.2466,
+              "y": 0.3997
+            },
+            "rightFoot": {
+              "x": 0.3054,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.0837,
+              "y": -0.0754
+            },
+            "rightHand": {
+              "x": 0.6765,
+              "y": -0.4464
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0854,
+            "hipShiftY": -0.1359,
+            "torsoAngle": -0.2752,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": 0.0294,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9887,
+              "y": -0.1252
+            },
+            "leftHand": {
+              "x": 0.4819,
+              "y": -0.7541
+            },
+            "rightHand": {
+              "x": -0.1652,
+              "y": 0.1237
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.7337,
+              "y": 0.5876
+            },
+            "midControl": {
+              "x": 1.0881,
+              "y": 0.1933
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "axeDropKick": {
+          "style": "axeDropKick",
+          "band": "kick",
+          "label": "Axe Drop Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 10,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1.35,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.0492,
+            "hipShiftY": -0.1042,
+            "torsoAngle": 0.0217,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.1425,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.6538,
+              "y": -0.7767
+            },
+            "leftHand": {
+              "x": 0.3597,
+              "y": -0.6003
+            },
+            "rightHand": {
+              "x": -0.1425,
+              "y": 0.0242
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0582,
+            "hipShiftY": -0.1042,
+            "torsoAngle": 0.2,
+            "twist": 0.35,
+            "leftFoot": {
+              "x": -0.1425,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9796,
+              "y": 0.1871
+            },
+            "leftHand": {
+              "x": 0.3281,
+              "y": 0.1011
+            },
+            "rightHand": {
+              "x": 0.3371,
+              "y": -0.1976
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6719,
+              "y": -0.7541
+            },
+            "midControl": {
+              "x": 1.0339,
+              "y": -0.4148
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "roundhouseKick": {
+          "style": "roundhouseKick",
+          "band": "kick",
+          "label": "Roundhouse Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 2,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.168,
+            "hipShiftY": -0.0499,
+            "torsoAngle": -0.12,
+            "twist": -0.45,
+            "leftFoot": {
+              "x": -0.2059,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.14,
+              "y": -0.04
+            },
+            "leftHand": {
+              "x": 0.094,
+              "y": -0.1151
+            },
+            "rightHand": {
+              "x": 0.4042,
+              "y": -0.5522
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0809,
+            "hipShiftY": -0.0589,
+            "torsoAngle": -0.39,
+            "twist": 0.85,
+            "leftFoot": {
+              "x": -0.2014,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9994,
+              "y": 0.0349
+            },
+            "leftHand": {
+              "x": -0.2285,
+              "y": -0.0256
+            },
+            "rightHand": {
+              "x": 0.2828,
+              "y": -0.5414
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6448,
+              "y": 0.684
+            },
+            "midControl": {
+              "x": 1.1595,
+              "y": 0.4849
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "spinningKick": {
+          "style": "spinningKick",
+          "band": "kick",
+          "label": "Spinning Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -5,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1997,
+            "hipShiftY": -0.0951,
+            "torsoAngle": -0.16,
+            "twist": -0.95,
+            "leftFoot": {
+              "x": -0.1968,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": -0.5769,
+              "y": 0.3681
+            },
+            "leftHand": {
+              "x": 0.094,
+              "y": -0.1151
+            },
+            "rightHand": {
+              "x": 0.4042,
+              "y": -0.5522
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.14,
+            "hipShiftY": -0.08,
+            "torsoAngle": -0.5,
+            "twist": 1.06,
+            "leftFoot": {
+              "x": -0.04,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9744,
+              "y": -0.225
+            },
+            "leftHand": {
+              "x": -0.18,
+              "y": -0.24
+            },
+            "rightHand": {
+              "x": 0.16,
+              "y": -0.42
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.586,
+              "y": 0.3726
+            },
+            "midControl": {
+              "x": 0.509,
+              "y": 0.5038
+            },
+            "thickness": 14,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "scissorsKick": {
+          "style": "scissorsKick",
+          "band": "kick",
+          "label": "Scissors Open Kick",
+          "limb": "bothLegs",
+          "defaultAngleDeg": -3,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.1,
+            "torsoAngle": -0.1,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": 0.14,
+              "y": 0.42
+            },
+            "rightFoot": {
+              "x": -0.1,
+              "y": 0.44
+            },
+            "leftHand": {
+              "x": -0.0882,
+              "y": -0.1025
+            },
+            "rightHand": {
+              "x": 0.24,
+              "y": -0.18
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0447,
+            "hipShiftY": -0.2128,
+            "torsoAngle": -0.36,
+            "twist": 0.65,
+            "leftFoot": {
+              "x": -0.8484,
+              "y": -0.0482
+            },
+            "rightFoot": {
+              "x": 0.9877,
+              "y": -0.1564
+            },
+            "leftHand": {
+              "x": -0.2511,
+              "y": -0.3107
+            },
+            "rightHand": {
+              "x": 0.3824,
+              "y": -0.8763
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.24,
+              "y": 0.18
+            },
+            "midControl": {
+              "x": 0.7036,
+              "y": 0.1418
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "lowSweepKick": {
+          "style": "lowSweepKick",
+          "band": "kick",
+          "label": "Low Sweep Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 16,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0911,
+            "hipShiftY": 0.3347,
+            "torsoAngle": 0.0832,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.2557,
+              "y": 0.6079
+            },
+            "rightFoot": {
+              "x": 0.2285,
+              "y": 0.6848
+            },
+            "leftHand": {
+              "x": 0.3869,
+              "y": -0.1252
+            },
+            "rightHand": {
+              "x": 0.0928,
+              "y": 0.169
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": -0.0142,
+            "hipShiftY": 0.285,
+            "torsoAngle": -0.9342,
+            "twist": 0.62,
+            "leftFoot": {
+              "x": -0.2557,
+              "y": 0.5988
+            },
+            "rightFoot": {
+              "x": 0.9661,
+              "y": 0.2595
+            },
+            "leftHand": {
+              "x": -0.5679,
+              "y": 0.816
+            },
+            "rightHand": {
+              "x": -0.3643,
+              "y": 0.7934
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1013,
+              "y": 0.7245
+            },
+            "midControl": {
+              "x": 0.6538,
+              "y": 0.6531
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "backKick": {
+          "style": "backKick",
+          "band": "kick",
+          "label": "Back Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": 6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0413,
+            "hipShiftY": -0.0861,
+            "torsoAngle": -0.3483,
+            "twist": -0.5,
+            "leftFoot": {
+              "x": -0.1606,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.0068,
+              "y": 0.2549
+            },
+            "leftHand": {
+              "x": -0.1109,
+              "y": -0.1387
+            },
+            "rightHand": {
+              "x": -0.6176,
+              "y": -0.0573
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0266,
+            "hipShiftY": -0.1087,
+            "torsoAngle": -0.5,
+            "twist": -0.95,
+            "leftFoot": {
+              "x": -0.1516,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.9945,
+              "y": 0.1045
+            },
+            "leftHand": {
+              "x": -0.3688,
+              "y": -0.6093
+            },
+            "rightHand": {
+              "x": 0.4955,
+              "y": -0.2383
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0249,
+              "y": 0.2821
+            },
+            "midControl": {
+              "x": 0.6448,
+              "y": 0.2821
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "flyingKick": {
+          "style": "flyingKick",
+          "band": "kick",
+          "label": "Flying Side Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.14,
+            "twist": 0.2,
+            "leftFoot": {
+              "x": -0.3597,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.3597,
+              "y": 0.4314
+            },
+            "leftHand": {
+              "x": -0.7398,
+              "y": -0.4283
+            },
+            "rightHand": {
+              "x": 0.4683,
+              "y": -0.2745
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.108,
+            "hipShiftY": -0.2445,
+            "torsoAngle": -0.4812,
+            "twist": 0.72,
+            "leftFoot": {
+              "x": 0.1968,
+              "y": 0.1373
+            },
+            "rightFoot": {
+              "x": 1.052,
+              "y": -0.0528
+            },
+            "leftHand": {
+              "x": -0.2421,
+              "y": -0.9351
+            },
+            "rightHand": {
+              "x": 0.5814,
+              "y": -0.3605
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.24,
+              "y": 0.18
+            },
+            "midControl": {
+              "x": 0.6991,
+              "y": 0.1011
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "supermanPunch": {
+          "style": "supermanPunch",
+          "band": "snare",
+          "label": "Superman Punch",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1,
+            "hipShiftY": 0.07,
+            "torsoAngle": -0.18,
+            "twist": -0.5,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.18,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.10633484162895926,
+              "y": -0.07085972850678743
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2664,
+            "hipShiftY": -0.2309,
+            "torsoAngle": 0.58,
+            "twist": 0.95,
+            "leftFoot": {
+              "x": 0.6222,
+              "y": 0.4224
+            },
+            "rightFoot": {
+              "x": -0.1018,
+              "y": 0.1418
+            },
+            "leftHand": {
+              "x": 0.3914,
+              "y": -0.374
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.26,
+              "y": -0.14
+            },
+            "midControl": {
+              "x": 0.4173,
+              "y": -0.1923
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "dragonLunge": {
+          "style": "dragonLunge",
+          "band": "snare",
+          "label": "Dragon Lunge",
+          "limb": "rightArm",
+          "defaultAngleDeg": -2,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.15,
+            "twist": -0.65,
+            "leftFoot": {
+              "x": -0.48,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.48,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.18,
+              "y": 0.12
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.3207,
+            "hipShiftY": 0.36,
+            "torsoAngle": 0.48,
+            "twist": 1.04,
+            "leftFoot": {
+              "x": -0.3145,
+              "y": 0.6531
+            },
+            "rightFoot": {
+              "x": 0.81,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.1606,
+              "y": 0.1871
+            },
+            "rightHand": {
+              "x": 0.9994,
+              "y": -0.0349
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0323,
+              "y": 0.0921
+            },
+            "midControl": {
+              "x": 0.5658,
+              "y": -0.0414
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "doublePalm": {
+          "style": "doublePalm",
+          "band": "snare",
+          "label": "Double Palm",
+          "limb": "bothArms",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.18,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.2059,
+              "y": -0.0392
+            },
+            "rightHand": {
+              "x": -0.0294,
+              "y": -0.0347
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.25,
+            "hipShiftY": 0.14,
+            "torsoAngle": 0.36,
+            "twist": 0.28,
+            "leftFoot": {
+              "x": -0.16,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.72,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.9226,
+              "y": -0.1148
+            },
+            "rightHand": {
+              "x": 1.0726,
+              "y": -0.0248
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0812,
+              "y": -0.1602
+            },
+            "midControl": {
+              "x": 0.5894,
+              "y": -0.185
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "overheadSnap": {
+          "style": "overheadSnap",
+          "band": "snare",
+          "label": "Overhead Snap",
+          "limb": "rightArm",
+          "defaultAngleDeg": -8,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.04,
+            "hipShiftY": -0.17,
+            "torsoAngle": -0.24,
+            "twist": -0.55,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.24,
+              "y": -0.82
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.22,
+            "hipShiftY": 0.12,
+            "torsoAngle": 0.44,
+            "twist": 0.88,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.16,
+              "y": -0.06
+            },
+            "rightHand": {
+              "x": 0.9903,
+              "y": -0.1392
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.0158,
+              "y": -0.7632
+            },
+            "midControl": {
+              "x": 1.1391,
+              "y": -0.4697
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "straightCross": {
+          "style": "straightCross",
+          "band": "snare",
+          "label": "Straight Cross",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.08,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.14,
+            "twist": -0.65,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.1109,
+              "y": -0.3967
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.24,
+            "hipShiftY": 0.04,
+            "torsoAngle": 0.3,
+            "twist": 0.98,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.14,
+              "y": -0.18
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.22,
+              "y": -0.3632
+            },
+            "midControl": {
+              "x": 0.6573,
+              "y": -0.3039
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "hookPunch": {
+          "style": "hookPunch",
+          "band": "snare",
+          "label": "Power Hook",
+          "limb": "rightArm",
+          "defaultAngleDeg": -5,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.07,
+            "hipShiftY": 0.05,
+            "torsoAngle": -0.15,
+            "twist": -0.6,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.05,
+              "y": -0.66
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.22,
+            "hipShiftY": 0.06,
+            "torsoAngle": 0.28,
+            "twist": 1,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.14,
+              "y": -0.18
+            },
+            "rightHand": {
+              "x": 0.9962,
+              "y": -0.0872
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.3009,
+              "y": -0.6003
+            },
+            "midControl": {
+              "x": 0.8891,
+              "y": -0.5188
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "spinningBackfist": {
+          "style": "spinningBackfist",
+          "band": "snare",
+          "label": "Spinning Backfist",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1047,
+            "hipShiftY": 0.1583,
+            "torsoAngle": -0.22,
+            "twist": 0.7,
+            "leftFoot": {
+              "x": -0.3462,
+              "y": 0.6305
+            },
+            "rightFoot": {
+              "x": 0.0249,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2285,
+              "y": 0.1599
+            },
+            "rightHand": {
+              "x": -0.5588,
+              "y": -0.1614
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": -1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.45,
+            "hipShiftY": 0.208,
+            "torsoAngle": -0.3621,
+            "twist": -0.92,
+            "leftFoot": {
+              "x": 0.5136,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": -0.129,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.2195,
+              "y": 0.1147
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": 1,
+              "leftArm": -1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.5543,
+              "y": -0.184
+            },
+            "midControl": {
+              "x": 0.6584,
+              "y": -0.3288
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "palmThrust": {
+          "style": "palmThrust",
+          "band": "snare",
+          "label": "Palm Thrust",
+          "limb": "rightArm",
+          "defaultAngleDeg": -4,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.0458,
+            "hipShiftY": 0.0723,
+            "torsoAngle": -0.08,
+            "twist": -0.4,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2511,
+              "y": -0.5731
+            },
+            "rightHand": {
+              "x": -0.0204,
+              "y": -0.1116
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2528,
+            "hipShiftY": 0.1492,
+            "torsoAngle": 0.2,
+            "twist": 0.72,
+            "leftFoot": {
+              "x": -0.2,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.68,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.3778,
+              "y": -0.0844
+            },
+            "rightHand": {
+              "x": 0.9976,
+              "y": -0.0698
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.0792,
+              "y": -0.0844
+            },
+            "midControl": {
+              "x": 0.7851,
+              "y": -0.2428
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "leadJab": {
+          "style": "leadJab",
+          "band": "snare",
+          "label": "Lead Jab",
+          "limb": "rightArm",
+          "defaultAngleDeg": -6,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.04,
+            "hipShiftY": 0.03,
+            "torsoAngle": -0.08,
+            "twist": -0.35,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.1335,
+              "y": -0.4012
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2347,
+            "hipShiftY": 0.0632,
+            "torsoAngle": 0.22,
+            "twist": 0.65,
+            "leftFoot": {
+              "x": -0.26,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.42,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.5724,
+              "y": -0.3605
+            },
+            "rightHand": {
+              "x": 0.9945,
+              "y": -0.1045
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.22,
+              "y": -0.3632
+            },
+            "midControl": {
+              "x": 0.6573,
+              "y": -0.3039
+            },
+            "thickness": 11,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "knifeHand": {
+          "style": "knifeHand",
+          "band": "hat",
+          "label": "Knife Hand",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.01,
+            "torsoAngle": -0.1754,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.4095,
+              "y": -0.3107
+            },
+            "rightHand": {
+              "x": -0.05,
+              "y": -0.74
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.0085,
+            "hipShiftY": -0.0046,
+            "torsoAngle": 0.5444,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.5633,
+              "y": -0.2066
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0068,
+              "y": -0.7541
+            },
+            "midControl": {
+              "x": 0.7036,
+              "y": -0.7089
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "diagParry": {
+          "style": "diagParry",
+          "band": "hat",
+          "label": "Diagonal Parry",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.1668,
+            "hipShiftY": 0.0225,
+            "torsoAngle": 0.04,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.2557,
+              "y": -0.1297
+            },
+            "rightHand": {
+              "x": 0.7986,
+              "y": -0.3469
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.2483,
+            "hipShiftY": 0.0994,
+            "torsoAngle": 0.17,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.3281,
+              "y": -0.0166
+            },
+            "rightHand": {
+              "x": 0.7262,
+              "y": -0.6274
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.6493,
+              "y": -0.1568
+            },
+            "midControl": {
+              "x": 1.0882,
+              "y": -0.3062
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "diagJab": {
+          "style": "diagJab",
+          "band": "hat",
+          "label": "Diagonal Jab",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0.02,
+            "hipShiftY": 0.01,
+            "torsoAngle": -0.3452,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.405,
+              "y": -0.3333
+            },
+            "rightHand": {
+              "x": 0.14,
+              "y": -0.42
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.15,
+            "hipShiftY": -0.05,
+            "torsoAngle": 0.17,
+            "twist": 0.52,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1606,
+              "y": -0.4148
+            },
+            "midControl": {
+              "x": 0.6357,
+              "y": -0.5188
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "elbowSlash": {
+          "style": "elbowSlash",
+          "band": "hat",
+          "label": "Elbow Slash",
+          "limb": "rightArm",
+          "defaultAngleDeg": -25,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.168,
+            "hipShiftY": 0.0451,
+            "torsoAngle": 0.04,
+            "twist": 0.15,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.491,
+              "y": -0.3243
+            },
+            "rightHand": {
+              "x": 0.0566,
+              "y": -0.6636
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.1261,
+            "hipShiftY": 0.0089,
+            "torsoAngle": 0.17,
+            "twist": 0.68,
+            "leftFoot": {
+              "x": -0.32,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.9063,
+              "y": -0.4226
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.0656,
+              "y": -0.6636
+            },
+            "midControl": {
+              "x": 0.6855,
+              "y": -0.7541
+            },
+            "thickness": 7.5,
+            "intensity": 0.72
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "shoryukenUppercut": {
+          "style": "shoryukenUppercut",
+          "band": "tom",
+          "label": "Rising Uppercut",
+          "limb": "rightArm",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0,
+            "hipShiftY": 0.16,
+            "torsoAngle": 0,
+            "twist": -0.55,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.12,
+              "y": 0.24
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.06,
+            "hipShiftY": -0.19,
+            "torsoAngle": -0.18,
+            "twist": 0.85,
+            "leftFoot": {
+              "x": -0.24,
+              "y": 0.76
+            },
+            "rightFoot": {
+              "x": 0.25,
+              "y": 0
+            },
+            "leftHand": {
+              "x": 0,
+              "y": -0.08
+            },
+            "rightHand": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1244,
+              "y": 0.2187
+            },
+            "midControl": {
+              "x": 0.319,
+              "y": -0.822
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "skySlam": {
+          "style": "skySlam",
+          "band": "tom",
+          "label": "Double Sky Slam",
+          "limb": "bothArms",
+          "defaultAngleDeg": -90,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1997,
+            "hipShiftY": 0.0723,
+            "torsoAngle": 0,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.0204,
+              "y": -0.193
+            },
+            "rightHand": {
+              "x": 0.22,
+              "y": -0.18
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0,
+            "hipShiftY": -0.14,
+            "torsoAngle": -0.3893,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.78
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": -0.075,
+              "y": -0.99
+            },
+            "rightHand": {
+              "x": 0.075,
+              "y": -0.99
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.1804,
+              "y": -0.3276
+            },
+            "midControl": {
+              "x": 0.1402,
+              "y": -0.7338
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "risingSkyKick": {
+          "style": "risingSkyKick",
+          "band": "tom",
+          "label": "Rising Sky Kick",
+          "limb": "rightLeg",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": -0.1454,
+            "hipShiftY": 0.0542,
+            "torsoAngle": 0,
+            "twist": 0,
+            "leftFoot": {
+              "x": -0.2104,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.22,
+              "y": 0.36
+            },
+            "leftHand": {
+              "x": 0.2828,
+              "y": -0.2247
+            },
+            "rightHand": {
+              "x": 0.28,
+              "y": 0.16
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": -0.1725,
+            "hipShiftY": -0.1449,
+            "torsoAngle": -0.512,
+            "twist": 0.5,
+            "leftFoot": {
+              "x": -0.1,
+              "y": 0.79
+            },
+            "rightFoot": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "leftHand": {
+              "x": -0.4005,
+              "y": -0.8582
+            },
+            "rightHand": {
+              "x": -0.31,
+              "y": 0.1916
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": 0.2873,
+              "y": 0.3138
+            },
+            "midControl": {
+              "x": 0.3281,
+              "y": -0.9306
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "hammerFist": {
+          "style": "hammerFist",
+          "band": "tom",
+          "label": "Hammer Fist",
+          "limb": "rightArm",
+          "defaultAngleDeg": -85,
+          "ringAngleBiasDeg": 0,
+          "windupHoldScale": 1,
+          "hitstopHoldScale": 1,
+          "windup": {
+            "hipShiftX": 0,
+            "hipShiftY": 0.09,
+            "torsoAngle": -0.16,
+            "twist": -0.6,
+            "leftFoot": {
+              "x": -0.34,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.34,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": -0.22,
+              "y": -0.7
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "hitstop": {
+            "hipShiftX": 0.08,
+            "hipShiftY": -0.15,
+            "torsoAngle": 0.2,
+            "twist": 0.78,
+            "leftFoot": {
+              "x": -0.28,
+              "y": 0.78
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.78
+            },
+            "leftHand": {
+              "x": 0.213,
+              "y": -0.2644
+            },
+            "rightHand": {
+              "x": 0.0872,
+              "y": -0.9962
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "from": {
+              "x": -0.2466,
+              "y": -0.6817
+            },
+            "midControl": {
+              "x": -0.1199,
+              "y": -0.9894
+            },
+            "thickness": 13,
+            "intensity": 1
+          },
+          "customized": true,
+          "isCustom": false
+        }
+      },
+      "taunts": {
+        "taunt0": {
+          "id": "taunt0",
+          "label": "Crossed Arms Watch",
+          "pose": {
+            "hipShiftX": -0.0191,
+            "hipShiftY": -0.119,
+            "torsoAngle": -0.2123,
+            "twist": 0.18,
+            "leftFoot": {
+              "x": -0.2076,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.2076,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.0546,
+              "y": -0.4036
+            },
+            "rightHand": {
+              "x": -0.1508,
+              "y": -0.3031
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": -1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "taunt1": {
+          "id": "taunt1",
+          "label": "Beckoning Taunt",
+          "pose": {
+            "hipShiftX": -0.055,
+            "hipShiftY": 0,
+            "torsoAngle": -0.1,
+            "twist": 0.18,
+            "leftFoot": {
+              "x": -0.36,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.36,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": -0.3125,
+              "y": 0.2039
+            },
+            "rightHand": {
+              "x": 0.2863,
+              "y": -0.574
+            },
+            "bendSigns": {
+              "leftLeg": -1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        },
+        "taunt2": {
+          "id": "taunt2",
+          "label": "Focused Charge Stance",
+          "pose": {
+            "hipShiftX": 0.1033,
+            "hipShiftY": 0.2044,
+            "torsoAngle": 0.14,
+            "twist": 0.42,
+            "leftFoot": {
+              "x": -0.44,
+              "y": 0.84
+            },
+            "rightFoot": {
+              "x": 0.44,
+              "y": 0.84
+            },
+            "leftHand": {
+              "x": 0.177,
+              "y": 0.1252
+            },
+            "rightHand": {
+              "x": 0.6883,
+              "y": 0.1995
+            },
+            "bendSigns": {
+              "leftLeg": 1,
+              "rightLeg": -1,
+              "leftArm": 1,
+              "rightArm": 1
+            }
+          },
+          "customized": true,
+          "isCustom": false
+        }
+      }
+    }
+  }
+}

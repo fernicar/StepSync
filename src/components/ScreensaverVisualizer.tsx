@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDown, Maximize2, Minimize2 } from 'lucide-react';
+import { AppWindow, ArrowDown, Maximize2, Minimize2 } from 'lucide-react';
 import { ChartDifficulty, DrumEvent, JudgementTier, Section, SimSoundMode, SyncData } from '../types';
 import { engine, SimDrumBand } from '../lib/AudioEngine';
 import { cn } from '../lib/utils';
@@ -527,6 +527,7 @@ export function ScreensaverVisualizer({
 
   const [preset, setPreset] = useState<WindshieldPreset>('glsl-space');
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [isFillTab, setIsFillTab] = useState(false);
   const [glFallback, setGlFallback] = useState(false);
   const [showInputHighway, setShowInputHighway] = useState(true);
   const [activeExportSize, setActiveExportSize] = useState<{ width: number; height: number } | null>(
@@ -670,6 +671,36 @@ export function ScreensaverVisualizer({
     document.addEventListener('fullscreenchange', onFsChange);
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
+
+  // Lock page scroll and allow Esc to exit Fill Tab (full available area) mode
+  useEffect(() => {
+    if (!isFillTab) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !document.fullscreenElement) {
+        setIsFillTab(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isFillTab]);
+
+  const toggleFillTab = async () => {
+    if (document.fullscreenElement === containerRef.current) {
+      try {
+        await document.exitFullscreen();
+      } catch {
+        // Ignore fullscreen exit errors
+      }
+      setIsFillTab(true);
+      return;
+    }
+    setIsFillTab((v) => !v);
+  };
 
   const toggleFullscreen = async () => {
     const el = containerRef.current;
@@ -2989,29 +3020,32 @@ export function ScreensaverVisualizer({
     accentHex: '#34d399',
   };
 
+  const isFullView = isFullscreen || isFillTab;
   const targetPreviewSize =
     activeExportSize ?? (exportHeight > exportWidth * 1.05 ? { width: exportWidth, height: exportHeight } : null);
   const isPortraitPreview = Boolean(
-    !isFullscreen && targetPreviewSize && targetPreviewSize.height > targetPreviewSize.width * 1.05
+    !isFullView && targetPreviewSize && targetPreviewSize.height > targetPreviewSize.width * 1.05
   );
 
   return (
     <div
       ref={containerRef}
       style={
-        !isFullscreen && targetPreviewSize
+        !isFullView && targetPreviewSize
           ? { aspectRatio: `${targetPreviewSize.width} / ${targetPreviewSize.height}` }
           : undefined
       }
       className={cn(
-        'relative overflow-hidden bg-[#04060b] select-none',
+        'overflow-hidden bg-[#04060b] select-none',
         isFullscreen
-          ? 'h-screen w-screen'
+          ? 'relative h-screen w-screen'
+          : isFillTab
+          ? 'fixed inset-0 z-50 h-screen w-screen'
           : isPortraitPreview
-          ? 'h-[min(74vh,640px)] max-w-full mx-auto'
+          ? 'relative h-[min(74vh,640px)] max-w-full mx-auto'
           : activeExportSize
-          ? 'w-full min-h-[420px]'
-          : 'w-full aspect-[16/10] min-h-[420px]'
+          ? 'relative w-full min-h-[420px]'
+          : 'relative w-full aspect-[16/10] min-h-[420px]'
       )}
     >
       {/* Layer 1: WebGL Procedural Windshield Canvas (GLSL Space / Wormhole / MilkDrop) */}
@@ -3207,24 +3241,40 @@ export function ScreensaverVisualizer({
             ))}
           </div>
           <div className="flex flex-col gap-[0.25em] shrink-0">
-            <button
-              type="button"
-              onClick={toggleFullscreen}
-              className="p-[0.25em] rounded-[0.2em] bg-white/[0.04] text-gray-300 hover:text-white hover:bg-white/[0.1] transition-colors shrink-0"
-              title={isFullscreen ? 'Exit Fullscreen' : 'Fullscreen Screensaver'}
-            >
-              {isFullscreen ? (
-                <Minimize2 className="w-[0.875em] h-[0.875em]" />
-              ) : (
-                <Maximize2 className="w-[0.875em] h-[0.875em]" />
-              )}
-            </button>
+            <div className="flex items-center gap-[0.25em]">
+              <button
+                type="button"
+                aria-pressed={isFillTab}
+                onClick={toggleFillTab}
+                className={cn(
+                  'p-[0.25em] rounded-[0.2em] transition-colors shrink-0',
+                  isFillTab
+                    ? 'bg-emerald-500 text-gray-950 font-semibold'
+                    : 'bg-white/[0.04] text-gray-300 hover:text-white hover:bg-white/[0.1]'
+                )}
+                title={isFillTab ? 'Exit Fill Browser Tab (Esc)' : 'Fill Available Browser Tab Area'}
+              >
+                <AppWindow className="w-[0.875em] h-[0.875em]" />
+              </button>
+              <button
+                type="button"
+                onClick={toggleFullscreen}
+                className="p-[0.25em] rounded-[0.2em] bg-white/[0.04] text-gray-300 hover:text-white hover:bg-white/[0.1] transition-colors shrink-0"
+                title={isFullscreen ? 'Exit Fullscreen' : 'Fullscreen Screensaver'}
+              >
+                {isFullscreen ? (
+                  <Minimize2 className="w-[0.875em] h-[0.875em]" />
+                ) : (
+                  <Maximize2 className="w-[0.875em] h-[0.875em]" />
+                )}
+              </button>
+            </div>
             <button
               type="button"
               aria-pressed={showInputHighway}
               onClick={() => setShowInputHighway((v) => !v)}
               className={cn(
-                'p-[0.25em] rounded-[0.2em] transition-colors shrink-0',
+                'p-[0.25em] rounded-[0.2em] transition-colors w-full flex items-center justify-center',
                 showInputHighway
                   ? 'bg-emerald-500 text-gray-950 font-semibold'
                   : 'bg-white/[0.04] text-gray-400 hover:text-white hover:bg-white/[0.1]'

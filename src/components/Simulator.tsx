@@ -21,6 +21,7 @@ import {
   ScreensaverVisualizer,
   ScreensaverWebmExportState,
 } from './ScreensaverVisualizer';
+import { StickmanVisualizer } from './StickmanVisualizer';
 import type { InputPercussionTrigger } from '../lib/rhythmBodyLanguage';
 
 function formatDurationClock(sec: number): string {
@@ -154,7 +155,7 @@ export function Simulator({
 }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
-  const [simViewMode, setSimViewMode] = useState<'stepmania' | 'screensaver'>('stepmania');
+  const [simViewMode, setSimViewMode] = useState<'stepmania' | 'screensaver' | 'stickman'>('stepmania');
 
   const [pinkPantherPct, setPinkPantherPct] = useState(20);
   const [percussionPct, setPercussionPct] = useState(200);
@@ -174,14 +175,14 @@ export function Simulator({
   });
 
   useEffect(() => {
-    if (simViewMode !== 'screensaver') {
+    return () => {
       screensaverExportRef.current?.cancelDemoWebmExport();
       setWebmExportState((prev) =>
         prev.status === 'idle'
           ? prev
           : { status: 'idle', elapsedSec: 0, durationSec: 0, error: null, lastFileName: prev.lastFileName }
       );
-    }
+    };
   }, [simViewMode]);
 
   const [isRecording, setIsRecording] = useState(false);
@@ -344,18 +345,51 @@ export function Simulator({
 
   const rawDrumEvents = audioMeta?.drumEvents || [];
 
-  const drumEvents = useMemo(
+  const easyDrumEvents = useMemo(
     () =>
       generateDifficultyChart(
         sections,
         rawDrumEvents,
         sync,
         difficultyMatrix,
-        difficulty,
+        'easy',
         bandPriorityOrder
       ),
-    [sections, rawDrumEvents, sync, difficultyMatrix, difficulty, bandPriorityOrder]
+    [sections, rawDrumEvents, sync, difficultyMatrix, bandPriorityOrder]
   );
+
+  const normalDrumEvents = useMemo(
+    () =>
+      generateDifficultyChart(
+        sections,
+        rawDrumEvents,
+        sync,
+        difficultyMatrix,
+        'normal',
+        bandPriorityOrder
+      ),
+    [sections, rawDrumEvents, sync, difficultyMatrix, bandPriorityOrder]
+  );
+
+  const hardDrumEvents = useMemo(
+    () =>
+      generateDifficultyChart(
+        sections,
+        rawDrumEvents,
+        sync,
+        difficultyMatrix,
+        'hard',
+        bandPriorityOrder
+      ),
+    [sections, rawDrumEvents, sync, difficultyMatrix, bandPriorityOrder]
+  );
+
+  const drumEvents =
+    difficulty === 'easy'
+      ? easyDrumEvents
+      : difficulty === 'normal'
+        ? normalDrumEvents
+        : hardDrumEvents;
 
   // Playtest scoring state & refs
   const [playScore, setPlayScore] = useState<ScoreSummary>(INITIAL_SCORE);
@@ -1147,11 +1181,11 @@ export function Simulator({
 
   return (
     <div className="flex flex-col md:flex-row gap-4 items-start justify-center w-full">
-      {/* LEFT COLUMN: Nested Simulation Stage Tabs (StepMania | Screensaver) */}
+      {/* LEFT COLUMN: Nested Simulation Stage Tabs (StepMania | Screensaver | Stickman) */}
       <div
         className={cn(
           'flex flex-col items-stretch',
-          simViewMode === 'screensaver'
+          simViewMode !== 'stepmania'
             ? 'w-full flex-1 min-w-0'
             : 'w-[360px] flex-shrink-0 items-center'
         )}
@@ -1182,9 +1216,25 @@ export function Simulator({
             >
               Screensaver
             </button>
+            <button
+              type="button"
+              onClick={() => setSimViewMode('stickman')}
+              className={cn(
+                'px-2 py-0.5 text-xs font-medium rounded-sm transition-colors whitespace-nowrap shrink-0',
+                simViewMode === 'stickman'
+                  ? 'bg-emerald-500 text-gray-950 font-semibold'
+                  : 'text-gray-400 hover:text-white hover:bg-white/[0.06]'
+              )}
+            >
+              Stickman
+            </button>
           </div>
           <span className="text-xs font-mono text-gray-500 truncate">
-            {simViewMode === 'stepmania' ? 'D F J K' : 'D F J K · 1-4 Presets'}
+            {simViewMode === 'stepmania'
+              ? 'D F J K'
+              : simViewMode === 'screensaver'
+                ? 'D F J K · 1-4 Presets'
+                : 'D F J K · 1-3 Views'}
           </span>
         </div>
 
@@ -1200,7 +1250,7 @@ export function Simulator({
               Space: Play/Pause · D F J K / Arrows: Lanes
             </div>
           </>
-        ) : (
+        ) : simViewMode === 'screensaver' ? (
           <>
             <ScreensaverVisualizer
               sync={sync}
@@ -1337,6 +1387,29 @@ export function Simulator({
               </div>
             </div>
           </>
+        ) : (
+          <StickmanVisualizer
+            sync={sync}
+            sections={sections}
+            isPlaying={isPlaying}
+            songDurationSec={audioMeta?.duration || engine.getBuffer()?.duration || 180}
+            easyDrumEvents={easyDrumEvents}
+            normalDrumEvents={normalDrumEvents}
+            hardDrumEvents={hardDrumEvents}
+            showDrumBaseLayer={showDrumBaseLayer}
+            difficulty={difficulty}
+            simSoundMode={simSoundMode}
+            delayCompensation={delayCompensation}
+            lastJudgementHudRef={lastJudgementHudRef}
+            playScoreRef={scoreMutableRef}
+            onPlaybackTick={evaluatePlaybackJudgement}
+            fileName={audioMeta?.fileName}
+            onBeforeDemoExportStart={resetPlayScore}
+            exportHandleRef={screensaverExportRef}
+            onWebmExportStateChange={setWebmExportState}
+            exportWidth={exportWidth}
+            exportHeight={exportHeight}
+          />
         )}
       </div>
 
@@ -1344,7 +1417,7 @@ export function Simulator({
       <div
         className={cn(
           'flex flex-col w-full space-y-3',
-          simViewMode === 'screensaver' ? 'md:w-[22rem] lg:w-[24rem] shrink-0' : 'max-w-md'
+          simViewMode !== 'stepmania' ? 'md:w-[22rem] lg:w-[24rem] shrink-0' : 'max-w-md'
         )}
       >
         {/* Sync Summary */}
@@ -1417,13 +1490,15 @@ export function Simulator({
           </div>
         </div>
 
-        {/* Configurable Screensaver Video Export (.webm, default 1280×720, plus 1920×1080 & 720×1280 vertical) */}
-        {simViewMode === 'screensaver' && (
+        {/* Configurable Video Export (.webm, default 1280×720, plus 1920×1080 & 720×1280 vertical) */}
+        {(simViewMode === 'screensaver' || simViewMode === 'stickman') && (
           <div className="pt-1.5 border-t border-white/[0.06] space-y-1.5">
             {webmExportState.status === 'idle' ? (
               <>
                 <div className="flex items-center justify-between gap-2 text-xs">
-                  <span className="text-gray-400 whitespace-nowrap">Screensaver Video</span>
+                  <span className="text-gray-400 whitespace-nowrap">
+                    {simViewMode === 'stickman' ? 'Stickman Video' : 'Screensaver Video'}
+                  </span>
                   <div className="inline-flex items-center gap-1 shrink-0">
                     <button
                       type="button"

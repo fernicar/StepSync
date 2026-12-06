@@ -254,7 +254,7 @@ export function GlobalTransport({
               style={{ left: `${hoverInfo.pct}%` }}
             />
             <div
-              className="pointer-events-none absolute -top-7 -translate-x-1/2 px-1.5 py-0.5 rounded-sm bg-black/95 text-xs font-mono tabular-nums text-gray-200 whitespace-nowrap"
+              className="pointer-events-none absolute top-6 z-50 -translate-x-1/2 px-1.5 py-0.5 rounded-sm bg-black/95 border border-white/10 shadow-lg text-xs font-mono tabular-nums text-gray-200 whitespace-nowrap"
               style={{ left: `${Math.min(92, Math.max(8, hoverInfo.pct))}%` }}
             >
               {formatClock(hoverInfo.time)} · B{hoverInfo.beat.toFixed(1)}

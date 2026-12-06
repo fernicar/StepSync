@@ -14,6 +14,8 @@ import {
   Trash2,
   Settings,
   RefreshCw,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import {
   DrumEvent,
@@ -231,6 +233,7 @@ export function StemStudio({
   const [setupExpanded, setSetupExpanded] = useState<boolean>(
     () => !hasDrumStem && !hasCachedAnalysis && cacheSource !== 'cleared'
   );
+  const [lanesOpen, setLanesOpen] = useState(false);
 
   // Auto-collapse heavy engine/import setup once a stem or cache becomes active,
   // and open automatically only if a fresh track starts with nothing loaded.
@@ -640,18 +643,25 @@ export function StemStudio({
         </div>
       )}
 
-      {/* Populated State: Pure Borderless Sheet Lane Manager */}
+      {/* Populated State: Collapsible Borderless Sheet Lane Manager */}
       {(hasDrumStem || hasCachedAnalysis) && !isRunning && (
         <div className="pt-1 space-y-1">
-          {/* Lane Manager Header */}
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2 text-xs">
-              <span className="font-semibold uppercase tracking-wider text-gray-300">Lanes</span>
-              <span className="text-gray-500 font-mono tabular-nums">
+          {/* Collapsible Lane Manager Header */}
+          <div className="flex flex-wrap items-center justify-between gap-2 py-0.5">
+            <button
+              type="button"
+              onClick={() => setLanesOpen((v) => !v)}
+              aria-expanded={lanesOpen}
+              className="flex items-center gap-2 min-w-0 flex-1 text-left text-xs hover:text-white transition-colors"
+            >
+              <span className="font-semibold uppercase tracking-wider text-gray-200 whitespace-nowrap">
+                Lanes
+              </span>
+              <span className="text-gray-500 font-mono tabular-nums truncate">
                 {laneRules.filter((r) => r.enabled).length} active · {drumEvents.length} hits
               </span>
-            </div>
-            <div className="inline-flex items-center gap-0.5">
+            </button>
+            <div className="inline-flex items-center gap-0.5 shrink-0">
               <button
                 type="button"
                 onClick={onResetLaneRules}
@@ -662,7 +672,10 @@ export function StemStudio({
               {onAddTomPreset && !laneRules.some((r) => r.name.toLowerCase().includes('tom')) && (
                 <button
                   type="button"
-                  onClick={onAddTomPreset}
+                  onClick={() => {
+                    setLanesOpen(true);
+                    onAddTomPreset();
+                  }}
                   className="inline-flex items-center gap-1 px-1.5 py-0.5 text-xs font-medium rounded-sm bg-pink-500/15 hover:bg-pink-500/25 text-pink-300 transition-colors whitespace-nowrap shrink-0"
                   title="Add modular Tom preset (110–300 Hz)"
                 >
@@ -672,16 +685,29 @@ export function StemStudio({
               )}
               <button
                 type="button"
-                onClick={onAddLaneRule}
+                onClick={() => {
+                  setLanesOpen(true);
+                  onAddLaneRule();
+                }}
                 className="inline-flex items-center gap-1 px-1.5 py-0.5 text-xs font-medium rounded-sm hover:bg-white/[0.06] text-gray-200 transition-colors whitespace-nowrap shrink-0"
               >
                 <Plus className="w-3 h-3" />
                 <span>Add Lane</span>
               </button>
+              <button
+                type="button"
+                onClick={() => setLanesOpen((v) => !v)}
+                aria-expanded={lanesOpen}
+                className="p-0.5 rounded-sm text-gray-400 hover:text-white hover:bg-white/[0.06] transition-colors"
+                title={lanesOpen ? 'Collapse Lanes' : 'Expand Lanes'}
+              >
+                {lanesOpen ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+              </button>
             </div>
           </div>
 
           {/* Flat Sheet Lane Rows (zero horizontal lines, zero cell borders) */}
+          {lanesOpen && (
           <div className="space-y-0.5">
             {laneRules.map((rule) => {
               const style = COLOR_STYLES[rule.color] || COLOR_STYLES.pink;
@@ -908,6 +934,7 @@ export function StemStudio({
               );
             })}
           </div>
+          )}
         </div>
       )}
     </section>
