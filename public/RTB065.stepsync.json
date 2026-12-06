@@ -1,0 +1,9071 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-06T12:43:14.022Z",
+  "audioMeta": {
+    "fileName": "RTB065.m4a",
+    "sampleRate": 48000,
+    "duration": 205.207
+  },
+  "sync": {
+    "bpm": 98,
+    "offset": 0.138,
+    "metronomeActive": false,
+    "volume": 1
+  },
+  "sections": [
+    {
+      "id": "0.6790881624823691",
+      "beat": 0,
+      "label": "Intro",
+      "density": "Medium"
+    },
+    {
+      "id": "0.9277660551335135",
+      "beat": 24,
+      "label": "Chorus",
+      "density": "Medium"
+    },
+    {
+      "id": "0.6116829029956261",
+      "beat": 56,
+      "label": "Instrumental",
+      "density": "Dense"
+    },
+    {
+      "id": "0.4366118073040546",
+      "beat": 88,
+      "label": "Verse 1",
+      "density": "Dense"
+    },
+    {
+      "id": "0.8564160396339681",
+      "beat": 120,
+      "label": "Chorus",
+      "density": "Medium"
+    },
+    {
+      "id": "0.6588574704069049",
+      "beat": 152,
+      "label": "Instrumental",
+      "density": "Medium"
+    },
+    {
+      "id": "0.24384925742157793",
+      "beat": 168,
+      "label": "Verse 2",
+      "density": "Dense"
+    },
+    {
+      "id": "0.007108813826284255",
+      "beat": 200,
+      "label": "Chorus",
+      "density": "Medium"
+    },
+    {
+      "id": "0.9483773709328251",
+      "beat": 232,
+      "label": "Bridge",
+      "density": "Medium"
+    },
+    {
+      "id": "0.0249353982810675",
+      "beat": 284,
+      "label": "Chorus",
+      "density": "Medium"
+    },
+    {
+      "id": "0.07762385566174301",
+      "beat": 316,
+      "label": "Instrumental",
+      "density": "Dense"
+    }
+  ],
+  "difficultyMatrix": {
+    "Sparse": {
+      "easy": {
+        "subdivision": 2,
+        "maxChords": 1
+      },
+      "normal": {
+        "subdivision": 4,
+        "maxChords": 1
+      },
+      "hard": {
+        "subdivision": "all",
+        "maxChords": null
+      }
+    },
+    "Medium": {
+      "easy": {
+        "subdivision": 4,
+        "maxChords": 1
+      },
+      "normal": {
+        "subdivision": 8,
+        "maxChords": 1
+      },
+      "hard": {
+        "subdivision": "all",
+        "maxChords": null
+      }
+    },
+    "Dense": {
+      "easy": {
+        "subdivision": 8,
+        "maxChords": 1
+      },
+      "normal": {
+        "subdivision": 8,
+        "maxChords": 2
+      },
+      "hard": {
+        "subdivision": "all",
+        "maxChords": null
+      }
+    }
+  },
+  "laneRules": [
+    {
+      "id": "kick",
+      "name": "Kick",
+      "enabled": true,
+      "minHz": 35,
+      "maxHz": 140,
+      "sensitivity": 1,
+      "lane": 2,
+      "altLane": null,
+      "distributeEvenOdd": false,
+      "distributeMode": "fixed",
+      "limiter": 16,
+      "color": "amber",
+      "badge": "K",
+      "isDefault": true
+    },
+    {
+      "id": "snare",
+      "name": "Snare / Clap",
+      "enabled": true,
+      "minHz": 180,
+      "maxHz": 2500,
+      "sensitivity": 0.03,
+      "lane": 3,
+      "altLane": null,
+      "distributeEvenOdd": false,
+      "distributeMode": "fixed",
+      "limiter": "on-4",
+      "color": "emerald",
+      "badge": "C",
+      "isDefault": true
+    },
+    {
+      "id": "hat",
+      "name": "Hi-Hat",
+      "enabled": true,
+      "minHz": 4500,
+      "maxHz": 16000,
+      "sensitivity": 0.12,
+      "lane": 0,
+      "altLane": 1,
+      "distributeEvenOdd": false,
+      "limiter": 16,
+      "color": "sky",
+      "badge": "H",
+      "isDefault": true
+    },
+    {
+      "id": "tom",
+      "name": "Tom",
+      "enabled": false,
+      "minHz": 110,
+      "maxHz": 300,
+      "sensitivity": 0.02,
+      "lane": 1,
+      "altLane": null,
+      "distributeEvenOdd": false,
+      "distributeMode": "fixed",
+      "limiter": 16,
+      "color": "pink",
+      "badge": "T",
+      "isDefault": true
+    }
+  ],
+  "quantizeDrums": true,
+  "delayCompensation": 0,
+  "auditionMode": "mix",
+  "blendRatio": 1,
+  "simulatorDifficulty": "normal",
+  "simSoundMode": "sync",
+  "simSoundEnabled": {
+    "kick": true,
+    "snare": true,
+    "hat": true,
+    "tom": true
+  },
+  "simVolume": 0,
+  "manualEdits": {
+    "suppressions": [],
+    "additions": []
+  },
+  "drumEvents": [
+    {
+      "time": 5.035959183673469,
+      "beat": 8,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 5.035959183673469,
+      "beat": 8,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5281274318695068,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 8.40330612244898,
+      "beat": 13.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5702552795410156,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 8.862489795918368,
+      "beat": 14.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5308042168617249,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 9.015551020408163,
+      "beat": 14.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 9.780857142857142,
+      "beat": 15.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7928445339202881,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 9.933918367346939,
+      "beat": 16,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9780365824699402,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 10.24004081632653,
+      "beat": 16.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5879156589508057,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 10.546163265306122,
+      "beat": 17,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5864334106445312,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 10.852285714285715,
+      "beat": 17.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9047216176986694,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 11.77065306122449,
+      "beat": 19,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9564501643180847,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 12.076775510204081,
+      "beat": 19.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8346292972564697,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 12.229836734693878,
+      "beat": 19.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 13.301265306122449,
+      "beat": 21.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7396121025085449,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 14.219632653061225,
+      "beat": 23,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7830427885055542,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 14.37269387755102,
+      "beat": 23.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 14.37269387755102,
+      "beat": 23.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5685082674026489,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 14.831877551020408,
+      "beat": 24,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 14.831877551020408,
+      "beat": 24,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8126521110534668,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 15.138,
+      "beat": 24.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.33589810132980347,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 15.138,
+      "beat": 24.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7703231573104858,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 15.444122448979591,
+      "beat": 25,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.981077253818512,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 16.056367346938778,
+      "beat": 26,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9941421151161194,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 16.056367346938778,
+      "beat": 26,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9138138890266418,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 16.056367346938778,
+      "beat": 26,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5674554705619812,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 16.66861224489796,
+      "beat": 27,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 17.280857142857144,
+      "beat": 28,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.48820269107818604,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 17.280857142857144,
+      "beat": 28,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8059580326080322,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 17.280857142857144,
+      "beat": 28,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.49221059679985046,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 17.893102040816327,
+      "beat": 29,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8463409543037415,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 18.505346938775514,
+      "beat": 30,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 18.505346938775514,
+      "beat": 30,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8436805605888367,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 18.505346938775514,
+      "beat": 30,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5219211578369141,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 18.658408163265307,
+      "beat": 30.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5347684621810913,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 18.811469387755103,
+      "beat": 30.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6009949445724487,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 18.9645306122449,
+      "beat": 30.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8364768624305725,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 18.9645306122449,
+      "beat": 30.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5346770286560059,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 19.117591836734697,
+      "beat": 31,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 19.117591836734697,
+      "beat": 31,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5867263078689575,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 19.72983673469388,
+      "beat": 32,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.49906155467033386,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 19.72983673469388,
+      "beat": 32,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7712152004241943,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 19.72983673469388,
+      "beat": 32,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6264021396636963,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 20.954326530612246,
+      "beat": 34,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.4275102913379669,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 20.954326530612246,
+      "beat": 34,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.868217408657074,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 20.954326530612246,
+      "beat": 34,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5296702980995178,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 21.566571428571432,
+      "beat": 35,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 22.02575510204082,
+      "beat": 35.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.12982714176177979,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 22.02575510204082,
+      "beat": 35.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5082622170448303,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 22.178816326530615,
+      "beat": 36,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 22.178816326530615,
+      "beat": 36,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7036828398704529,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 22.331877551020412,
+      "beat": 36.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.47964128851890564,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 22.484938775510205,
+      "beat": 36.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 22.638,
+      "beat": 36.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.30043989419937134,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 22.638,
+      "beat": 36.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.598259687423706,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 22.7910612244898,
+      "beat": 37,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9398642182350159,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 23.09718367346939,
+      "beat": 37.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13055728375911713,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 23.250244897959185,
+      "beat": 37.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 23.250244897959185,
+      "beat": 37.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.492270290851593,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 23.40330612244898,
+      "beat": 38,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7488670349121094,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 23.709428571428575,
+      "beat": 38.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 23.709428571428575,
+      "beat": 38.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6075330972671509,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 23.86248979591837,
+      "beat": 38.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3851606249809265,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 24.015551020408164,
+      "beat": 39,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9857472777366638,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 24.015551020408164,
+      "beat": 39,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6460530757904053,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 24.16861224489796,
+      "beat": 39.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8205037713050842,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 24.321673469387758,
+      "beat": 39.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5022938251495361,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 24.62779591836735,
+      "beat": 40,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3438335359096527,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 25.240040816326534,
+      "beat": 41,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9766650795936584,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 25.69922448979592,
+      "beat": 41.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.931724488735199,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 25.852285714285717,
+      "beat": 42,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 25.852285714285717,
+      "beat": 42,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7829810380935669,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 26.4645306122449,
+      "beat": 43,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 26.4645306122449,
+      "beat": 43,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.595658004283905,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 26.617591836734697,
+      "beat": 43.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 26.770653061224493,
+      "beat": 43.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5437059998512268,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 26.923714285714286,
+      "beat": 43.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 27.076775510204083,
+      "beat": 44,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3971196115016937,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 27.076775510204083,
+      "beat": 44,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 27.689020408163266,
+      "beat": 45,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9703819155693054,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 28.301265306122453,
+      "beat": 46,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.27716195583343506,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 28.301265306122453,
+      "beat": 46,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5177438259124756,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 28.607387755102042,
+      "beat": 46.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.5320850014686584,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 28.607387755102042,
+      "beat": 46.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6862491369247437,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 28.913510204081636,
+      "beat": 47,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.93229079246521,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 28.913510204081636,
+      "beat": 47,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6583533883094788,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 29.066571428571432,
+      "beat": 47.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2400878518819809,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 29.219632653061225,
+      "beat": 47.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8544214963912964,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 29.52575510204082,
+      "beat": 48,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 29.984938775510205,
+      "beat": 48.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 30.138,
+      "beat": 49,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7184143662452698,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 30.444122448979595,
+      "beat": 49.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 30.59718367346939,
+      "beat": 49.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 30.90330612244898,
+      "beat": 50.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 31.056367346938778,
+      "beat": 50.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 31.209428571428575,
+      "beat": 50.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 31.36248979591837,
+      "beat": 51,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7313216328620911,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 31.515551020408164,
+      "beat": 51.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 34.42371428571428,
+      "beat": 56,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 34.42371428571428,
+      "beat": 56,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8208209872245789,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 34.42371428571428,
+      "beat": 56,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7208022475242615,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 34.729836734693876,
+      "beat": 56.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.26758578419685364,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 34.88289795918367,
+      "beat": 56.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14852042496204376,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 35.03595918367347,
+      "beat": 57,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 35.189020408163266,
+      "beat": 57.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6639039516448975,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 35.34208163265306,
+      "beat": 57.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 35.49514285714286,
+      "beat": 57.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 35.49514285714286,
+      "beat": 57.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6551727652549744,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 35.64820408163265,
+      "beat": 58,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 35.801265306122446,
+      "beat": 58.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1279519647359848,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 35.95432653061224,
+      "beat": 58.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.39401376247406006,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 35.95432653061224,
+      "beat": 58.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8199109435081482,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 36.260448979591835,
+      "beat": 59,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 36.260448979591835,
+      "beat": 59,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8827371597290039,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 36.56657142857143,
+      "beat": 59.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 36.87269387755102,
+      "beat": 60,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 36.87269387755102,
+      "beat": 60,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8210126757621765,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 36.87269387755102,
+      "beat": 60,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7483959197998047,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 37.17881632653061,
+      "beat": 60.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.778710663318634,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 37.4849387755102,
+      "beat": 61,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8494470715522766,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 37.4849387755102,
+      "beat": 61,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6234996318817139,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 37.791061224489795,
+      "beat": 61.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 37.94412244897959,
+      "beat": 61.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 37.94412244897959,
+      "beat": 61.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6505290865898132,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 38.09718367346939,
+      "beat": 62,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 38.40330612244898,
+      "beat": 62.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.42764145135879517,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 38.40330612244898,
+      "beat": 62.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6861404776573181,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 38.55636734693878,
+      "beat": 62.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7145106792449951,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 38.70942857142857,
+      "beat": 63,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 38.70942857142857,
+      "beat": 63,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6886576414108276,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 39.01555102040816,
+      "beat": 63.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 39.16861224489796,
+      "beat": 63.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7794723510742188,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 39.321673469387754,
+      "beat": 64,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.4542456567287445,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 39.321673469387754,
+      "beat": 64,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 39.321673469387754,
+      "beat": 64,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8448697924613953,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 39.62779591836735,
+      "beat": 64.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7105112671852112,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 39.780857142857144,
+      "beat": 64.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9098271727561951,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 40.08697959183673,
+      "beat": 65.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5892224311828613,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 40.24004081632653,
+      "beat": 65.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 40.39310204081632,
+      "beat": 65.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 40.39310204081632,
+      "beat": 65.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5222241282463074,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 40.54616326530612,
+      "beat": 66,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 40.69922448979592,
+      "beat": 66.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.34637507796287537,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 40.85228571428571,
+      "beat": 66.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 40.85228571428571,
+      "beat": 66.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6248141527175903,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 41.15840816326531,
+      "beat": 67,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9832158088684082,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 41.15840816326531,
+      "beat": 67,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6643205285072327,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 41.4645306122449,
+      "beat": 67.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 41.61759183673469,
+      "beat": 67.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 41.92371428571428,
+      "beat": 68.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2381570190191269,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 42.229836734693876,
+      "beat": 68.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 42.689020408163266,
+      "beat": 69.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 42.84208163265306,
+      "beat": 69.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.6884802579879761,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 43.301265306122446,
+      "beat": 70.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.6395972967147827,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 43.45432653061224,
+      "beat": 70.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.7871436476707458,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 43.60738775510204,
+      "beat": 71,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7305192947387695,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 43.60738775510204,
+      "beat": 71,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 43.760448979591835,
+      "beat": 71.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.312635600566864,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 44.219632653061225,
+      "beat": 72,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8440309762954712,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 44.67881632653061,
+      "beat": 72.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 44.831877551020405,
+      "beat": 73,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8292382955551147,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 45.138,
+      "beat": 73.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8536959290504456,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 45.291061224489795,
+      "beat": 73.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.28452542424201965,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 45.44412244897959,
+      "beat": 74,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 45.59718367346939,
+      "beat": 74.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.765924334526062,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 45.750244897959185,
+      "beat": 74.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14664743840694427,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 45.90330612244898,
+      "beat": 74.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8467095494270325,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 46.05636734693878,
+      "beat": 75,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7964137196540833,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 46.05636734693878,
+      "beat": 75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 46.362489795918364,
+      "beat": 75.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8518061637878418,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 46.51555102040816,
+      "beat": 75.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7486258149147034,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 46.66861224489796,
+      "beat": 76,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.5419582724571228,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 46.66861224489796,
+      "beat": 76,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8044266104698181,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 46.66861224489796,
+      "beat": 76,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6266453862190247,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 46.97473469387755,
+      "beat": 76.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.84059739112854,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 47.12779591836735,
+      "beat": 76.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7409753799438477,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 47.280857142857144,
+      "beat": 77,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 47.58697959183674,
+      "beat": 77.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9695826172828674,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 47.74004081632653,
+      "beat": 77.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2273302525281906,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 47.89310204081632,
+      "beat": 78,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 48.04616326530612,
+      "beat": 78.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.412933886051178,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 48.19922448979592,
+      "beat": 78.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.4539547562599182,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 48.35228571428571,
+      "beat": 78.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 48.50534693877551,
+      "beat": 79,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8748026490211487,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 48.65840816326531,
+      "beat": 79.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 48.8114693877551,
+      "beat": 79.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9094070196151733,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 49.1175918367347,
+      "beat": 80,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.4058097302913666,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 49.1175918367347,
+      "beat": 80,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.827039361000061,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 49.1175918367347,
+      "beat": 80,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5698275566101074,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 49.42371428571428,
+      "beat": 80.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7358748316764832,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 49.729836734693876,
+      "beat": 81,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9505646228790283,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 49.729836734693876,
+      "beat": 81,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6530757546424866,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 50.03595918367347,
+      "beat": 81.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8995881080627441,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 50.189020408163266,
+      "beat": 81.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16132022440433502,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 50.34208163265306,
+      "beat": 82,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9034357070922852,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 50.49514285714286,
+      "beat": 82.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 50.64820408163265,
+      "beat": 82.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.211056649684906,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 50.64820408163265,
+      "beat": 82.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5240456461906433,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 50.801265306122446,
+      "beat": 82.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6712349057197571,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 50.95432653061224,
+      "beat": 83,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9853879809379578,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 51.260448979591835,
+      "beat": 83.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7623992562294006,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 51.41351020408163,
+      "beat": 83.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9660456776618958,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 51.56657142857143,
+      "beat": 84,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.848427414894104,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 51.719632653061225,
+      "beat": 84.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 51.87269387755102,
+      "beat": 84.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8665599226951599,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 52.02575510204082,
+      "beat": 84.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6108893156051636,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 52.17881632653061,
+      "beat": 85,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 52.331877551020405,
+      "beat": 85.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 52.4849387755102,
+      "beat": 85.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.630609393119812,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 52.638,
+      "beat": 85.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.5369831919670105,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 52.791061224489795,
+      "beat": 86,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8445360064506531,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 52.94412244897959,
+      "beat": 86.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6204382181167603,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 53.09718367346939,
+      "beat": 86.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9129177927970886,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 53.250244897959185,
+      "beat": 86.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 53.70942857142857,
+      "beat": 87.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.589857280254364,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 54.01555102040816,
+      "beat": 88,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 54.47473469387755,
+      "beat": 88.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8386425375938416,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 54.62779591836735,
+      "beat": 89,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21976609528064728,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 54.62779591836735,
+      "beat": 89,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9485321044921875,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 54.62779591836735,
+      "beat": 89,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5986144542694092,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 54.93391836734694,
+      "beat": 89.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.971486508846283,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 55.08697959183674,
+      "beat": 89.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.5559731125831604,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 55.08697959183674,
+      "beat": 89.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7467471361160278,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 55.39310204081632,
+      "beat": 90.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 55.54616326530612,
+      "beat": 90.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16342990100383759,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 55.54616326530612,
+      "beat": 90.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7695382237434387,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 55.69922448979592,
+      "beat": 90.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.4998877942562103,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 55.85228571428571,
+      "beat": 91,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 56.15840816326531,
+      "beat": 91.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 56.3114693877551,
+      "beat": 91.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.682314932346344,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 56.4645306122449,
+      "beat": 92,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.41378629207611084,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 56.4645306122449,
+      "beat": 92,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8717490434646606,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 56.4645306122449,
+      "beat": 92,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5294026732444763,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 56.6175918367347,
+      "beat": 92.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1608658879995346,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 56.6175918367347,
+      "beat": 92.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 56.770653061224486,
+      "beat": 92.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5574303269386292,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 57.07677551020408,
+      "beat": 93,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 57.07677551020408,
+      "beat": 93,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7399461269378662,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 57.229836734693876,
+      "beat": 93.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6616300344467163,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 57.38289795918367,
+      "beat": 93.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1772516965866089,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 57.38289795918367,
+      "beat": 93.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9425739645957947,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 57.53595918367347,
+      "beat": 93.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.38882797956466675,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 57.53595918367347,
+      "beat": 93.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.623203456401825,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 57.689020408163266,
+      "beat": 94,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9500972032546997,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 57.84208163265306,
+      "beat": 94.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 57.99514285714286,
+      "beat": 94.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.5156784057617188,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 58.148204081632656,
+      "beat": 94.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 58.301265306122446,
+      "beat": 95,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 58.60738775510204,
+      "beat": 95.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9208447337150574,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 58.760448979591835,
+      "beat": 95.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5727546811103821,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 58.91351020408163,
+      "beat": 96,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.41935980319976807,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 59.06657142857143,
+      "beat": 96.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1322667896747589,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 59.06657142857143,
+      "beat": 96.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5474129319190979,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 59.219632653061225,
+      "beat": 96.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 59.37269387755102,
+      "beat": 96.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.22536364197731018,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 59.37269387755102,
+      "beat": 96.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 59.52575510204082,
+      "beat": 97,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9738898277282715,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 59.52575510204082,
+      "beat": 97,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.532455325126648,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 59.67881632653061,
+      "beat": 97.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.73505038022995,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 59.831877551020405,
+      "beat": 97.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7383432388305664,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 59.9849387755102,
+      "beat": 97.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.43556466698646545,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 59.9849387755102,
+      "beat": 97.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.49439549446105957,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 60.291061224489795,
+      "beat": 98.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.491583913564682,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 60.44412244897959,
+      "beat": 98.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.38243645429611206,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 60.59718367346939,
+      "beat": 98.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14669275283813477,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 60.59718367346939,
+      "beat": 98.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 60.750244897959185,
+      "beat": 99,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8226171135902405,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 60.750244897959185,
+      "beat": 99,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 60.90330612244898,
+      "beat": 99.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7149865627288818,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 61.05636734693878,
+      "beat": 99.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 61.20942857142857,
+      "beat": 99.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.819642961025238,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 61.362489795918364,
+      "beat": 100,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3281671702861786,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 61.362489795918364,
+      "beat": 100,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8272925615310669,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 61.66861224489796,
+      "beat": 100.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5944488644599915,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 61.821673469387754,
+      "beat": 100.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2518630921840668,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 61.821673469387754,
+      "beat": 100.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5138013958930969,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 61.97473469387755,
+      "beat": 101,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7382665872573853,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 62.12779591836735,
+      "beat": 101.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.570300281047821,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 62.280857142857144,
+      "beat": 101.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 62.43391836734694,
+      "beat": 101.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 62.58697959183674,
+      "beat": 102,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 62.74004081632653,
+      "beat": 102.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5474008917808533,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 62.89310204081632,
+      "beat": 102.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8220517635345459,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 62.89310204081632,
+      "beat": 102.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5517736673355103,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 63.04616326530612,
+      "beat": 102.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 63.19922448979592,
+      "beat": 103,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.960570216178894,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 63.35228571428571,
+      "beat": 103.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.6719545125961304,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 63.8114693877551,
+      "beat": 104,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21554771065711975,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 64.4237142857143,
+      "beat": 105,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.838831901550293,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 64.57677551020409,
+      "beat": 105.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 64.88289795918368,
+      "beat": 105.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 64.88289795918368,
+      "beat": 105.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5080956220626831,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 65.03595918367347,
+      "beat": 106,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6871323585510254,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 65.18902040816327,
+      "beat": 106.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7371615767478943,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 65.34208163265306,
+      "beat": 106.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15947631001472473,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 65.64820408163266,
+      "beat": 107,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9143292903900146,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 65.64820408163266,
+      "beat": 107,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6628049612045288,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 65.95432653061225,
+      "beat": 107.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 66.10738775510205,
+      "beat": 107.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8560606837272644,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 66.26044897959184,
+      "beat": 108,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1735406517982483,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 66.26044897959184,
+      "beat": 108,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 66.26044897959184,
+      "beat": 108,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.595045804977417,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 66.41351020408165,
+      "beat": 108.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6687188148498535,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 66.56657142857144,
+      "beat": 108.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7528125643730164,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 66.71963265306123,
+      "beat": 108.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8747764825820923,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 66.87269387755103,
+      "beat": 109,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 67.02575510204082,
+      "beat": 109.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2772633731365204,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 67.17881632653062,
+      "beat": 109.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8970462679862976,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 67.33187755102041,
+      "beat": 109.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21475647389888763,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 67.33187755102041,
+      "beat": 109.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5113672018051147,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 67.48493877551022,
+      "beat": 110,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 67.638,
+      "beat": 110.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7485819458961487,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 67.79106122448981,
+      "beat": 110.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.19368933141231537,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 67.79106122448981,
+      "beat": 110.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5237236022949219,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 67.9441224489796,
+      "beat": 110.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5751108527183533,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 68.09718367346939,
+      "beat": 111,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.826202929019928,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 68.09718367346939,
+      "beat": 111,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7003949880599976,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 68.40330612244898,
+      "beat": 111.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7283908724784851,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 68.70942857142857,
+      "beat": 112,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1555022895336151,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 68.70942857142857,
+      "beat": 112,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9620283246040344,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 68.70942857142857,
+      "beat": 112,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6285260319709778,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 68.86248979591838,
+      "beat": 112.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6136860847473145,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 69.01555102040817,
+      "beat": 112.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 69.16861224489797,
+      "beat": 112.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8919330835342407,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 69.32167346938776,
+      "beat": 113,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 69.47473469387755,
+      "beat": 113.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1571720391511917,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 69.78085714285714,
+      "beat": 113.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1673828512430191,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 70.08697959183674,
+      "beat": 114.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8706557750701904,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 70.24004081632654,
+      "beat": 114.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16294318437576294,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 70.24004081632654,
+      "beat": 114.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5523743629455566,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 70.54616326530613,
+      "beat": 115,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 70.54616326530613,
+      "beat": 115,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5406264066696167,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 71.00534693877552,
+      "beat": 115.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.23397092521190643,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 72.99514285714287,
+      "beat": 119,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 73.14820408163266,
+      "beat": 119.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 73.30126530612246,
+      "beat": 119.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.38472193479537964,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 73.60738775510205,
+      "beat": 120,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.5939305424690247,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 73.60738775510205,
+      "beat": 120,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 73.60738775510205,
+      "beat": 120,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8414745330810547,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 74.21963265306123,
+      "beat": 121,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 74.21963265306123,
+      "beat": 121,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5852891206741333,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 74.67881632653062,
+      "beat": 121.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2373858094215393,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 75.138,
+      "beat": 122.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2679326832294464,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 75.4441224489796,
+      "beat": 123,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 75.75024489795919,
+      "beat": 123.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7732357978820801,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 76.05636734693879,
+      "beat": 124,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.34548816084861755,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 76.05636734693879,
+      "beat": 124,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.837554931640625,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 76.51555102040817,
+      "beat": 124.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21206983923912048,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 76.66861224489797,
+      "beat": 125,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 76.66861224489797,
+      "beat": 125,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.686676561832428,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 76.97473469387756,
+      "beat": 125.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.28118032217025757,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 77.43391836734695,
+      "beat": 126.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 77.58697959183674,
+      "beat": 126.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1908884048461914,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 77.89310204081633,
+      "beat": 127,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 77.89310204081633,
+      "beat": 127,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5295624732971191,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 78.19922448979592,
+      "beat": 127.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7074609398841858,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 78.50534693877552,
+      "beat": 128,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3351323902606964,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 78.50534693877552,
+      "beat": 128,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.765555739402771,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 79.1175918367347,
+      "beat": 129,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.861041784286499,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 79.57677551020409,
+      "beat": 129.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2918643653392792,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 79.88289795918368,
+      "beat": 130.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.8718485236167908,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 80.03595918367347,
+      "beat": 130.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2349996715784073,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 80.34208163265306,
+      "beat": 131,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 80.34208163265306,
+      "beat": 131,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5507542490959167,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 80.64820408163266,
+      "beat": 131.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6057276725769043,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 80.95432653061225,
+      "beat": 132,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2718321681022644,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 80.95432653061225,
+      "beat": 132,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9581165909767151,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 81.26044897959184,
+      "beat": 132.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6931379437446594,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 81.41351020408165,
+      "beat": 132.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 81.56657142857144,
+      "beat": 133,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 81.56657142857144,
+      "beat": 133,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5003010630607605,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 81.87269387755103,
+      "beat": 133.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.19326907396316528,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 82.02575510204082,
+      "beat": 133.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1884320080280304,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 82.33187755102041,
+      "beat": 134.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5086588263511658,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 82.48493877551022,
+      "beat": 134.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21071584522724152,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 82.638,
+      "beat": 134.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.32273218035697937,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 82.79106122448981,
+      "beat": 135,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 82.9441224489796,
+      "beat": 135.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16287167370319366,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 83.40330612244898,
+      "beat": 136,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17695565521717072,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 84.01555102040817,
+      "beat": 137,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 84.47473469387756,
+      "beat": 137.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20952484011650085,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 84.62779591836735,
+      "beat": 138,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9449048042297363,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 84.93391836734695,
+      "beat": 138.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.23933520913124084,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 85.24004081632654,
+      "beat": 139,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 85.24004081632654,
+      "beat": 139,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5685926675796509,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 85.39310204081633,
+      "beat": 139.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2085782140493393,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 85.69922448979592,
+      "beat": 139.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9639252424240112,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 85.85228571428573,
+      "beat": 140,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.24720488488674164,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 85.85228571428573,
+      "beat": 140,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 86.31146938775511,
+      "beat": 140.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15077534317970276,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 86.4645306122449,
+      "beat": 141,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8845758438110352,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 86.7706530612245,
+      "beat": 141.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.24632330238819122,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 87.22983673469389,
+      "beat": 142.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3240782916545868,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 87.38289795918368,
+      "beat": 142.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1356515884399414,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 87.68902040816327,
+      "beat": 143,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 87.68902040816327,
+      "beat": 143,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7135872840881348,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 87.84208163265306,
+      "beat": 143.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14226572215557098,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 88.30126530612246,
+      "beat": 144,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16304107010364532,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 88.30126530612246,
+      "beat": 144,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8245447874069214,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 88.91351020408165,
+      "beat": 145,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 89.37269387755103,
+      "beat": 145.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16361233592033386,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 89.67881632653062,
+      "beat": 146.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 89.83187755102041,
+      "beat": 146.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.12346817553043365,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 90.138,
+      "beat": 147,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8398222327232361,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 90.29106122448981,
+      "beat": 147.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 90.59718367346939,
+      "beat": 147.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 90.75024489795919,
+      "beat": 148,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8280937671661377,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 90.90330612244898,
+      "beat": 148.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9781720042228699,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 91.05636734693879,
+      "beat": 148.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21415826678276062,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 91.36248979591838,
+      "beat": 149,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9957505464553833,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 91.51555102040817,
+      "beat": 149.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 91.66861224489797,
+      "beat": 149.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6036730408668518,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 91.82167346938776,
+      "beat": 149.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9839581251144409,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 92.28085714285714,
+      "beat": 150.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 92.43391836734695,
+      "beat": 150.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9267098307609558,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 92.58697959183674,
+      "beat": 151,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8854252099990845,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 92.74004081632654,
+      "beat": 151.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 93.19922448979592,
+      "beat": 152,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8311229348182678,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 93.35228571428573,
+      "beat": 152.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20609404146671295,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 93.50534693877552,
+      "beat": 152.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21385884284973145,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 93.50534693877552,
+      "beat": 152.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8997665047645569,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 93.81146938775511,
+      "beat": 153,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9862456917762756,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 94.1175918367347,
+      "beat": 153.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.510668158531189,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 94.4237142857143,
+      "beat": 154,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 94.72983673469389,
+      "beat": 154.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5408807396888733,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 95.03595918367348,
+      "beat": 155,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 95.03595918367348,
+      "beat": 155,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5463052988052368,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 95.34208163265306,
+      "beat": 155.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7623157501220703,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 95.64820408163266,
+      "beat": 156,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.4920921325683594,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 95.64820408163266,
+      "beat": 156,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8991947174072266,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 95.64820408163266,
+      "beat": 156,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5493336319923401,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 95.95432653061225,
+      "beat": 156.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7725173234939575,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 96.26044897959184,
+      "beat": 157,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8914937376976013,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 96.56657142857144,
+      "beat": 157.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 97.17881632653062,
+      "beat": 158.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6325215697288513,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 97.33187755102041,
+      "beat": 158.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14960502088069916,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 97.33187755102041,
+      "beat": 158.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 97.48493877551022,
+      "beat": 159,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 97.79106122448981,
+      "beat": 159.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.562981367111206,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 97.9441224489796,
+      "beat": 159.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5742759108543396,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 98.0971836734694,
+      "beat": 160,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17560742795467377,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 98.0971836734694,
+      "beat": 160,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8975898027420044,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 98.0971836734694,
+      "beat": 160,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6057785153388977,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 98.40330612244898,
+      "beat": 160.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.12334548681974411,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 98.40330612244898,
+      "beat": 160.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7510595321655273,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 98.70942857142857,
+      "beat": 161,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 98.86248979591838,
+      "beat": 161.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9009387493133545,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 99.01555102040817,
+      "beat": 161.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 99.32167346938776,
+      "beat": 162,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 99.78085714285714,
+      "beat": 162.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5620821714401245,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 99.93391836734695,
+      "beat": 163,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9446101188659668,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 99.93391836734695,
+      "beat": 163,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6087542176246643,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 100.85228571428573,
+      "beat": 164.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13985615968704224,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 101.00534693877552,
+      "beat": 164.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5088540315628052,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 101.31146938775511,
+      "beat": 165.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3802281320095062,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 101.4645306122449,
+      "beat": 165.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6407482028007507,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 101.6175918367347,
+      "beat": 165.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18103240430355072,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 101.9237142857143,
+      "beat": 166.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.49143919348716736,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 102.07677551020409,
+      "beat": 166.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.49376049637794495,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 102.38289795918368,
+      "beat": 167,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8684144020080566,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 102.53595918367348,
+      "beat": 167.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.22140519320964813,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 102.84208163265306,
+      "beat": 167.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.23499958217144012,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 102.99514285714287,
+      "beat": 168,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 102.99514285714287,
+      "beat": 168,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5180301070213318,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 103.30126530612246,
+      "beat": 168.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.795019805431366,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 103.60738775510205,
+      "beat": 169,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9647461175918579,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 103.91351020408165,
+      "beat": 169.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.4972897171974182,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 104.06657142857144,
+      "beat": 169.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 104.06657142857144,
+      "beat": 169.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5527499318122864,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 104.21963265306123,
+      "beat": 170,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5167303085327148,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 104.37269387755103,
+      "beat": 170.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9596685171127319,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 104.52575510204082,
+      "beat": 170.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3235340714454651,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 104.83187755102041,
+      "beat": 171,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 104.83187755102041,
+      "beat": 171,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5423935055732727,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 104.98493877551022,
+      "beat": 171.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6520827412605286,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 105.4441224489796,
+      "beat": 172,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.35386261343955994,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 105.4441224489796,
+      "beat": 172,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.780570924282074,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 105.90330612244898,
+      "beat": 172.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7776234745979309,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 106.05636734693879,
+      "beat": 173,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 106.36248979591838,
+      "beat": 173.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 106.51555102040817,
+      "beat": 173.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.43576523661613464,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 106.66861224489797,
+      "beat": 174,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9478777050971985,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 106.82167346938776,
+      "beat": 174.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7168875932693481,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 106.97473469387756,
+      "beat": 174.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3135443329811096,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 106.97473469387756,
+      "beat": 174.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6392388343811035,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 107.12779591836735,
+      "beat": 174.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8405554294586182,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 107.28085714285714,
+      "beat": 175,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 107.58697959183674,
+      "beat": 175.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 107.89310204081633,
+      "beat": 176,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.31984952092170715,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 107.89310204081633,
+      "beat": 176,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7501769065856934,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 107.89310204081633,
+      "beat": 176,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5535964965820312,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 108.19922448979592,
+      "beat": 176.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 108.35228571428573,
+      "beat": 176.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8687068819999695,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 108.50534693877552,
+      "beat": 177,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9883824586868286,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 108.50534693877552,
+      "beat": 177,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5628904700279236,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 108.81146938775511,
+      "beat": 177.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6591801047325134,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 108.9645306122449,
+      "beat": 177.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.24551109969615936,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 109.4237142857143,
+      "beat": 178.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17453187704086304,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 109.4237142857143,
+      "beat": 178.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.708294153213501,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 109.57677551020409,
+      "beat": 178.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6051470041275024,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 109.72983673469389,
+      "beat": 179,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 109.72983673469389,
+      "beat": 179,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5111798048019409,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 109.88289795918368,
+      "beat": 179.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7554401159286499,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 110.03595918367348,
+      "beat": 179.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 110.34208163265306,
+      "beat": 180,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1637047678232193,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 110.34208163265306,
+      "beat": 180,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7821298241615295,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 110.49514285714287,
+      "beat": 180.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6229351758956909,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 110.64820408163266,
+      "beat": 180.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7052122354507446,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 110.80126530612246,
+      "beat": 180.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 110.95432653061225,
+      "beat": 181,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 111.26044897959184,
+      "beat": 181.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 111.41351020408165,
+      "beat": 181.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.860397219657898,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 111.56657142857144,
+      "beat": 182,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 111.71963265306123,
+      "beat": 182.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5286262035369873,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 111.87269387755103,
+      "beat": 182.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 112.02575510204082,
+      "beat": 182.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 112.17881632653062,
+      "beat": 183,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 112.33187755102041,
+      "beat": 183.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 112.48493877551022,
+      "beat": 183.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5025542378425598,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 112.79106122448981,
+      "beat": 184,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.19123047590255737,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 113.25024489795919,
+      "beat": 184.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8044963479042053,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 113.40330612244898,
+      "beat": 185,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9884417057037354,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 113.55636734693879,
+      "beat": 185.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.158929705619812,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 113.70942857142857,
+      "beat": 185.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6184831857681274,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 113.86248979591838,
+      "beat": 185.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 114.16861224489797,
+      "beat": 186.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7860127091407776,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 114.32167346938776,
+      "beat": 186.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15555104613304138,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 114.62779591836735,
+      "beat": 187,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8218198418617249,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 114.62779591836735,
+      "beat": 187,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5161880850791931,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 114.93391836734695,
+      "beat": 187.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7407965660095215,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 115.08697959183674,
+      "beat": 187.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8528700470924377,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 115.24004081632654,
+      "beat": 188,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2983590364456177,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 115.24004081632654,
+      "beat": 188,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8498414754867554,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 115.24004081632654,
+      "beat": 188,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6935608983039856,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 115.85228571428573,
+      "beat": 189,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.935828685760498,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 116.00534693877552,
+      "beat": 189.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 116.31146938775511,
+      "beat": 189.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 116.4645306122449,
+      "beat": 190,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14973661303520203,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 116.4645306122449,
+      "beat": 190,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8644982576370239,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 116.6175918367347,
+      "beat": 190.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.30119287967681885,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 116.7706530612245,
+      "beat": 190.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 116.7706530612245,
+      "beat": 190.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5817790627479553,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 116.9237142857143,
+      "beat": 190.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1256251484155655,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 116.9237142857143,
+      "beat": 190.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7562990188598633,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 117.07677551020409,
+      "beat": 191,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 117.07677551020409,
+      "beat": 191,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5974863171577454,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 117.38289795918368,
+      "beat": 191.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7720115184783936,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 117.53595918367348,
+      "beat": 191.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6109568476676941,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 117.68902040816327,
+      "beat": 192,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 117.68902040816327,
+      "beat": 192,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8798649311065674,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 117.99514285714287,
+      "beat": 192.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5103331804275513,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 118.30126530612246,
+      "beat": 193,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8085333108901978,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 118.45432653061225,
+      "beat": 193.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3026041090488434,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 118.76044897959184,
+      "beat": 193.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 118.91351020408165,
+      "beat": 194,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.23962751030921936,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 118.91351020408165,
+      "beat": 194,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 119.06657142857144,
+      "beat": 194.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6497116684913635,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 119.21963265306123,
+      "beat": 194.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17029626667499542,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 119.21963265306123,
+      "beat": 194.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7063204050064087,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 119.52575510204082,
+      "beat": 195,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 119.52575510204082,
+      "beat": 195,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.564223051071167,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 119.98493877551022,
+      "beat": 195.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3708297610282898,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 120.138,
+      "beat": 196,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 120.29106122448981,
+      "beat": 196.25,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8170222043991089,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 120.4441224489796,
+      "beat": 196.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14889879524707794,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 120.75024489795919,
+      "beat": 197,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5277566909790039,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 122.58697959183674,
+      "beat": 200,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17519986629486084,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 122.58697959183674,
+      "beat": 200,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 123.19922448979592,
+      "beat": 201,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 123.65840816326532,
+      "beat": 201.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 123.9645306122449,
+      "beat": 202.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 124.1175918367347,
+      "beat": 202.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18015681207180023,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 124.4237142857143,
+      "beat": 203,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 125.03595918367348,
+      "beat": 204,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 125.03595918367348,
+      "beat": 204,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.768342137336731,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 125.34208163265306,
+      "beat": 204.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5855919718742371,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 125.49514285714287,
+      "beat": 204.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17794528603553772,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 125.64820408163266,
+      "beat": 205,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9501709938049316,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 125.95432653061225,
+      "beat": 205.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1743222326040268,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 126.41351020408165,
+      "beat": 206.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 126.56657142857144,
+      "beat": 206.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 126.87269387755103,
+      "beat": 207,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 126.87269387755103,
+      "beat": 207,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5027979016304016,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 127.48493877551022,
+      "beat": 208,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 128.0971836734694,
+      "beat": 209,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8256616592407227,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 128.55636734693877,
+      "beat": 209.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 128.86248979591838,
+      "beat": 210.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 129.01555102040817,
+      "beat": 210.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1962132304906845,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 129.32167346938778,
+      "beat": 211,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 129.32167346938778,
+      "beat": 211,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5693687200546265,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 129.62779591836735,
+      "beat": 211.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.700768232345581,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 129.93391836734693,
+      "beat": 212,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18335184454917908,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 129.93391836734693,
+      "beat": 212,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8512870073318481,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 130.39310204081633,
+      "beat": 212.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 130.54616326530612,
+      "beat": 213,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8677225112915039,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 130.85228571428573,
+      "beat": 213.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.35184887051582336,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 131.4645306122449,
+      "beat": 214.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1491013467311859,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 131.6175918367347,
+      "beat": 214.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 131.7706530612245,
+      "beat": 215,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9747503995895386,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 131.7706530612245,
+      "beat": 215,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5541672706604004,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 131.92371428571428,
+      "beat": 215.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15713904798030853,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 132.38289795918368,
+      "beat": 216,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.36426597833633423,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 132.84208163265308,
+      "beat": 216.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 132.99514285714287,
+      "beat": 217,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8519837856292725,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 133.45432653061226,
+      "beat": 217.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 133.60738775510205,
+      "beat": 218,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 133.76044897959184,
+      "beat": 218.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 133.91351020408163,
+      "beat": 218.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 134.21963265306124,
+      "beat": 219,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 134.21963265306124,
+      "beat": 219,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5645418763160706,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 134.37269387755103,
+      "beat": 219.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14272087812423706,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 134.6788163265306,
+      "beat": 219.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15191152691841125,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 134.83187755102043,
+      "beat": 220,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14952899515628815,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 134.83187755102043,
+      "beat": 220,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 135.2910612244898,
+      "beat": 220.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3067101240158081,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 135.4441224489796,
+      "beat": 221,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 135.7502448979592,
+      "beat": 221.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.23430299758911133,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 136.2094285714286,
+      "beat": 222.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 136.36248979591838,
+      "beat": 222.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 136.66861224489796,
+      "beat": 223,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 136.66861224489796,
+      "beat": 223,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5240040421485901,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 136.82167346938778,
+      "beat": 223.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.25987932085990906,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 137.28085714285714,
+      "beat": 224,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2218983769416809,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 137.28085714285714,
+      "beat": 224,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7419254183769226,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 137.89310204081633,
+      "beat": 225,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 138.35228571428573,
+      "beat": 225.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 138.6584081632653,
+      "beat": 226.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 138.8114693877551,
+      "beat": 226.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15927347540855408,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 139.1175918367347,
+      "beat": 227,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 139.1175918367347,
+      "beat": 227,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5465111136436462,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 139.2706530612245,
+      "beat": 227.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2242121696472168,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 139.5767755102041,
+      "beat": 227.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 139.7298367346939,
+      "beat": 228,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9370480179786682,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 139.88289795918368,
+      "beat": 228.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 140.03595918367347,
+      "beat": 228.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16582649946212769,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 140.34208163265308,
+      "beat": 229,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.22526411712169647,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 140.80126530612245,
+      "beat": 229.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16850268840789795,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 140.95432653061226,
+      "beat": 230,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8365007042884827,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 141.10738775510205,
+      "beat": 230.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.19749003648757935,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 141.26044897959184,
+      "beat": 230.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2577368915081024,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 141.41351020408163,
+      "beat": 230.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.9489982724189758,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 141.56657142857145,
+      "beat": 231,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9111760258674622,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 141.71963265306124,
+      "beat": 231.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13591350615024567,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 142.1788163265306,
+      "beat": 232,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 142.48493877551022,
+      "beat": 232.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2652955949306488,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 149.21963265306124,
+      "beat": 243.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9569712281227112,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 151.97473469387756,
+      "beat": 248,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13936656713485718,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 151.97473469387756,
+      "beat": 248,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9280185103416443,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 152.12779591836735,
+      "beat": 248.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2054443657398224,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 152.43391836734693,
+      "beat": 248.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 153.19922448979594,
+      "beat": 250,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 153.81146938775512,
+      "beat": 251,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 154.42371428571428,
+      "beat": 252,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.41753074526786804,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 155.64820408163266,
+      "beat": 254,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 156.26044897959184,
+      "beat": 255,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.768530547618866,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 156.26044897959184,
+      "beat": 255,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.554270327091217,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 156.87269387755103,
+      "beat": 256,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1797950565814972,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 156.87269387755103,
+      "beat": 256,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9613280892372131,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 157.02575510204082,
+      "beat": 256.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1421252340078354,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 157.1788163265306,
+      "beat": 256.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15725217759609222,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 157.1788163265306,
+      "beat": 256.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8742858171463013,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 157.33187755102043,
+      "beat": 256.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1264757215976715,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 157.48493877551022,
+      "beat": 257,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 157.7910612244898,
+      "beat": 257.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.12863382697105408,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 158.40330612244898,
+      "beat": 258.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5302735567092896,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 158.55636734693877,
+      "beat": 258.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 158.7094285714286,
+      "beat": 259,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.895656168460846,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 158.7094285714286,
+      "beat": 259,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7019296884536743,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 159.32167346938778,
+      "beat": 260,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.314630389213562,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 159.32167346938778,
+      "beat": 260,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.843715488910675,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 159.62779591836735,
+      "beat": 260.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2808205783367157,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 159.78085714285714,
+      "beat": 260.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1338931918144226,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 159.93391836734693,
+      "beat": 261,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7876734733581543,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 160.24004081632654,
+      "beat": 261.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14382421970367432,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 160.54616326530612,
+      "beat": 262,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2609346807003021,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 160.54616326530612,
+      "beat": 262,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 160.69922448979594,
+      "beat": 262.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14801733195781708,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 160.85228571428573,
+      "beat": 262.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.4968520700931549,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 161.00534693877552,
+      "beat": 262.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2555540204048157,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 161.00534693877552,
+      "beat": 262.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9649282097816467,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 161.1584081632653,
+      "beat": 263,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 161.4645306122449,
+      "beat": 263.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 1,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 161.7706530612245,
+      "beat": 264,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14882344007492065,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 161.7706530612245,
+      "beat": 264,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 161.7706530612245,
+      "beat": 264,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7800257205963135,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 162.0767755102041,
+      "beat": 264.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14567656815052032,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 162.0767755102041,
+      "beat": 264.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6290527582168579,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 162.38289795918368,
+      "beat": 265,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13896870613098145,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 162.38289795918368,
+      "beat": 265,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 162.38289795918368,
+      "beat": 265,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6700321435928345,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 162.6890204081633,
+      "beat": 265.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1351388841867447,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 162.99514285714287,
+      "beat": 266,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16233095526695251,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 162.99514285714287,
+      "beat": 266,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8554526567459106,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 162.99514285714287,
+      "beat": 266,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5381223559379578,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 163.45432653061226,
+      "beat": 266.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1457202136516571,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 163.60738775510205,
+      "beat": 267,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16949737071990967,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 163.60738775510205,
+      "beat": 267,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7789018154144287,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 163.91351020408163,
+      "beat": 267.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7568181157112122,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 164.06657142857145,
+      "beat": 267.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.22804704308509827,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 164.21963265306124,
+      "beat": 268,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17155039310455322,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 164.21963265306124,
+      "beat": 268,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5165902972221375,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 164.52575510204082,
+      "beat": 268.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8486188054084778,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 164.83187755102043,
+      "beat": 269,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14620070159435272,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 164.83187755102043,
+      "beat": 269,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8930482268333435,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 164.83187755102043,
+      "beat": 269,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.8238155245780945,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 165.138,
+      "beat": 269.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18353083729743958,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 165.4441224489796,
+      "beat": 270,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16122309863567352,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 165.4441224489796,
+      "beat": 270,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8013330101966858,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 165.7502448979592,
+      "beat": 270.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21918585896492004,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 165.90330612244898,
+      "beat": 270.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.24432684481143951,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 166.05636734693877,
+      "beat": 271,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15631103515625,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 166.05636734693877,
+      "beat": 271,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8059611320495605,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 166.36248979591838,
+      "beat": 271.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1869206428527832,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 166.66861224489796,
+      "beat": 272,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18939706683158875,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 166.66861224489796,
+      "beat": 272,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8729909062385559,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 166.66861224489796,
+      "beat": 272,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5163659453392029,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 166.97473469387756,
+      "beat": 272.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14802680909633636,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 167.12779591836735,
+      "beat": 272.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 167.28085714285714,
+      "beat": 273,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15262305736541748,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 167.28085714285714,
+      "beat": 273,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9692490696907043,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 167.28085714285714,
+      "beat": 273,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5593512058258057,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 167.58697959183675,
+      "beat": 273.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1506413072347641,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 167.89310204081633,
+      "beat": 274,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20062050223350525,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 167.89310204081633,
+      "beat": 274,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 168.19922448979594,
+      "beat": 274.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15213970839977264,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 168.35228571428573,
+      "beat": 274.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.27396270632743835,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 168.50534693877552,
+      "beat": 275,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1574174016714096,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 168.50534693877552,
+      "beat": 275,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8562528491020203,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 168.6584081632653,
+      "beat": 275.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18039830029010773,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 168.81146938775512,
+      "beat": 275.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2092265486717224,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 169.42371428571428,
+      "beat": 276.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1329956352710724,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 169.5767755102041,
+      "beat": 276.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.12795628607273102,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 169.7298367346939,
+      "beat": 277,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16415345668792725,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 169.88289795918368,
+      "beat": 277.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3190773129463196,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 170.03595918367347,
+      "beat": 277.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14723950624465942,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 170.1890204081633,
+      "beat": 277.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3315640091896057,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 170.34208163265308,
+      "beat": 278,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 172.7910612244898,
+      "beat": 282,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 172.7910612244898,
+      "beat": 282,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6798598766326904,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 172.9441224489796,
+      "beat": 282.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 173.0971836734694,
+      "beat": 282.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 173.2502448979592,
+      "beat": 282.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5275678634643555,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 173.40330612244898,
+      "beat": 283,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 173.55636734693877,
+      "beat": 283.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2535116374492645,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 173.7094285714286,
+      "beat": 283.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5167682766914368,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 174.01555102040817,
+      "beat": 284,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.568394660949707,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 174.01555102040817,
+      "beat": 284,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8890788555145264,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 174.01555102040817,
+      "beat": 284,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5681440234184265,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 174.62779591836735,
+      "beat": 285,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9518354535102844,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 175.08697959183675,
+      "beat": 285.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2711632251739502,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 175.54616326530612,
+      "beat": 286.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 175.85228571428573,
+      "beat": 287,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 176.4645306122449,
+      "beat": 288,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 176.4645306122449,
+      "beat": 288,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9959465861320496,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 176.92371428571428,
+      "beat": 288.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 177.0767755102041,
+      "beat": 289,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 177.0767755102041,
+      "beat": 289,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5154567956924438,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 177.38289795918368,
+      "beat": 289.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 177.84208163265308,
+      "beat": 290.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13462640345096588,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 177.99514285714287,
+      "beat": 290.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 178.30126530612245,
+      "beat": 291,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 178.45432653061226,
+      "beat": 291.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 178.91351020408163,
+      "beat": 292,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.4346090853214264,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 178.91351020408163,
+      "beat": 292,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8873512744903564,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 179.52575510204082,
+      "beat": 293,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 179.98493877551022,
+      "beat": 293.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18776121735572815,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 180.2910612244898,
+      "beat": 294.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14482779800891876,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 180.4441224489796,
+      "beat": 294.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17414098978042603,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 180.7502448979592,
+      "beat": 295,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8730359673500061,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 181.2094285714286,
+      "beat": 295.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20976193249225616,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 181.36248979591838,
+      "beat": 296,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.35015127062797546,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 181.36248979591838,
+      "beat": 296,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7799676060676575,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 181.82167346938778,
+      "beat": 296.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15792328119277954,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 181.97473469387756,
+      "beat": 297,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 182.28085714285714,
+      "beat": 297.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17814651131629944,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 182.58697959183675,
+      "beat": 298,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17064934968948364,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 182.58697959183675,
+      "beat": 298,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 182.89310204081633,
+      "beat": 298.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1701429933309555,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 183.04616326530612,
+      "beat": 298.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18377690017223358,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 183.19922448979594,
+      "beat": 299,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.885545015335083,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 183.35228571428573,
+      "beat": 299.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.19586758315563202,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 183.50534693877552,
+      "beat": 299.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.4947977066040039,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 183.81146938775512,
+      "beat": 300,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2085811197757721,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 183.81146938775512,
+      "beat": 300,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.849595844745636,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 184.2706530612245,
+      "beat": 300.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2091948688030243,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 184.42371428571428,
+      "beat": 301,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 184.7298367346939,
+      "beat": 301.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16624176502227783,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 184.88289795918368,
+      "beat": 301.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20639008283615112,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 185.03595918367347,
+      "beat": 302,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6302359104156494,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 185.1890204081633,
+      "beat": 302.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1471760869026184,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 185.34208163265308,
+      "beat": 302.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18695954978466034,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 185.64820408163266,
+      "beat": 303,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8975937962532043,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 185.80126530612245,
+      "beat": 303.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16011853516101837,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 186.10738775510205,
+      "beat": 303.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15494215488433838,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 186.26044897959184,
+      "beat": 304,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.3062475621700287,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 186.26044897959184,
+      "beat": 304,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.8265535831451416,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 186.71963265306124,
+      "beat": 304.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16692854464054108,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 186.87269387755103,
+      "beat": 305,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 187.33187755102043,
+      "beat": 305.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20040200650691986,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 187.638,
+      "beat": 306.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16027383506298065,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 187.7910612244898,
+      "beat": 306.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2038138508796692,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 188.0971836734694,
+      "beat": 307,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 188.0971836734694,
+      "beat": 307,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5039635300636292,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 188.2502448979592,
+      "beat": 307.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16184686124324799,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 188.7094285714286,
+      "beat": 308,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1983128935098648,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 188.7094285714286,
+      "beat": 308,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7524226903915405,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 189.01555102040817,
+      "beat": 308.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.7045747637748718,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 189.16861224489796,
+      "beat": 308.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15939904749393463,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 189.32167346938778,
+      "beat": 309,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 189.62779591836735,
+      "beat": 309.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21500076353549957,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 189.78085714285714,
+      "beat": 309.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.22819246351718903,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 189.93391836734696,
+      "beat": 310,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6044686436653137,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 190.08697959183675,
+      "beat": 310.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.19956013560295105,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 190.24004081632654,
+      "beat": 310.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2045327126979828,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 190.24004081632654,
+      "beat": 310.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5557395219802856,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 190.54616326530612,
+      "beat": 311,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 190.69922448979594,
+      "beat": 311.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 1,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 190.85228571428573,
+      "beat": 311.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6058749556541443,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 191.00534693877552,
+      "beat": 311.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1538771688938141,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 191.1584081632653,
+      "beat": 312,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.7459896802902222,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 191.31146938775512,
+      "beat": 312.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14433801174163818,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 191.4645306122449,
+      "beat": 312.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18258732557296753,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 191.7706530612245,
+      "beat": 313,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17899316549301147,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 191.92371428571428,
+      "beat": 313.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17274363338947296,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 192.2298367346939,
+      "beat": 313.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.15085893869400024,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 192.38289795918368,
+      "beat": 314,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 192.53595918367347,
+      "beat": 314.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.38355910778045654,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 192.84208163265308,
+      "beat": 314.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14953801035881042,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 192.99514285714287,
+      "beat": 315,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9784823060035706,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 193.14820408163266,
+      "beat": 315.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.16846375167369843,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 193.60738775510205,
+      "beat": 316,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20751464366912842,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 193.60738775510205,
+      "beat": 316,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.716742753982544,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 193.91351020408163,
+      "beat": 316.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.24397017061710358,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 194.21963265306124,
+      "beat": 317,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 194.52575510204082,
+      "beat": 317.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.13786949217319489,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 194.6788163265306,
+      "beat": 317.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18936535716056824,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 194.83187755102043,
+      "beat": 318,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.662360668182373,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 194.98493877551022,
+      "beat": 318.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.7327649593353271,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 195.138,
+      "beat": 318.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1939045637845993,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 195.138,
+      "beat": 318.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5287114381790161,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 195.2910612244898,
+      "beat": 318.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5853282809257507,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 195.4441224489796,
+      "beat": 319,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 195.4441224489796,
+      "beat": 319,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6592130661010742,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 195.7502448979592,
+      "beat": 319.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.216563418507576,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 195.7502448979592,
+      "beat": 319.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.9144441485404968,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 195.90330612244898,
+      "beat": 319.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6963371634483337,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 196.0563673469388,
+      "beat": 320,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.39455917477607727,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 196.0563673469388,
+      "beat": 320,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9714449644088745,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 196.51555102040817,
+      "beat": 320.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14194893836975098,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 196.66861224489796,
+      "beat": 321,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9101243615150452,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 196.97473469387756,
+      "beat": 321.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.6471744179725647,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 197.12779591836735,
+      "beat": 321.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20629608631134033,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 197.28085714285714,
+      "beat": 322,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.49467936158180237,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 197.43391836734696,
+      "beat": 322.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.12936179339885712,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 197.58697959183675,
+      "beat": 322.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18273408710956573,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 197.89310204081633,
+      "beat": 323,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 198.04616326530612,
+      "beat": 323.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20350000262260437,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 198.50534693877552,
+      "beat": 324,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.767870306968689,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 198.6584081632653,
+      "beat": 324.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.649549126625061,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 198.81146938775512,
+      "beat": 324.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5863250494003296,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 198.9645306122449,
+      "beat": 324.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.24160577356815338,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 199.1175918367347,
+      "beat": 325,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 199.42371428571428,
+      "beat": 325.5,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.6788904666900635,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 199.5767755102041,
+      "beat": 325.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1831405907869339,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 199.5767755102041,
+      "beat": 325.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5001227855682373,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 199.7298367346939,
+      "beat": 326,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5866478681564331,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 199.88289795918368,
+      "beat": 326.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.22918206453323364,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 200.03595918367347,
+      "beat": 326.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2104884684085846,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 200.1890204081633,
+      "beat": 326.75,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5693954229354858,
+      "lane": 1,
+      "source": "drum"
+    },
+    {
+      "time": 200.34208163265308,
+      "beat": 327,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 200.34208163265308,
+      "beat": 327,
+      "band": "hat",
+      "color": "sky",
+      "badge": "H",
+      "energy": 0.5680599808692932,
+      "lane": 0,
+      "source": "drum"
+    },
+    {
+      "time": 200.49514285714287,
+      "beat": 327.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18468394875526428,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 200.64820408163266,
+      "beat": 327.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.1200362890958786,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 200.80126530612245,
+      "beat": 327.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20401300489902496,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 200.95432653061226,
+      "beat": 328,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 1,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 201.10738775510205,
+      "beat": 328.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2022898644208908,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 201.26044897959184,
+      "beat": 328.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.17547626793384552,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 201.56657142857145,
+      "beat": 329,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.23110419511795044,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 202.02575510204082,
+      "beat": 329.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.2064797282218933,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 202.1788163265306,
+      "beat": 330,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9756578207015991,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 202.33187755102043,
+      "beat": 330.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.21137428283691406,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 202.638,
+      "beat": 330.75,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.18071892857551575,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 202.7910612244898,
+      "beat": 331,
+      "band": "snare",
+      "color": "emerald",
+      "badge": "C",
+      "energy": 0.9150637984275818,
+      "lane": 3,
+      "source": "drum"
+    },
+    {
+      "time": 202.9441224489796,
+      "beat": 331.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.20238730311393738,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 203.5563673469388,
+      "beat": 332.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.520240306854248,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 203.7094285714286,
+      "beat": 332.5,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.27206963300704956,
+      "lane": 2,
+      "source": "drum"
+    },
+    {
+      "time": 204.16861224489796,
+      "beat": 333.25,
+      "band": "kick",
+      "color": "amber",
+      "badge": "K",
+      "energy": 0.14079450070858002,
+      "lane": 2,
+      "source": "drum"
+    }
+  ]
+}

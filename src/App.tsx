@@ -86,6 +86,7 @@ interface BundledStepSyncCombo {
 const BUNDLED_STEPSYNC_COMBOS: BundledStepSyncCombo[] = [
   { id: '166', label: '166', fileName: '166.m4a', detail: '96 BPM' },
   { id: 'bvr008', label: 'bvr008', fileName: 'bvr008.m4a', detail: '146 BPM' },
+  { id: 'RTB065', label: 'rtb065', fileName: 'RTB065.m4a', detail: '98 BPM' },
 ];
 
 export default function App() {
